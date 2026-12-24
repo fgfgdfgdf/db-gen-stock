@@ -14,8 +14,6 @@ venv/
 .idea/
 .vscode/
 
-# 本地工作目录
-.workbuddy/
 
 # 生成的数据库文件
 db/
