@@ -80,7 +80,7 @@ fetch  600941.SH: 10 rows (+10 ~0 =0)
 done: fetched=5 skipped=0 failed=0 inserted=91 updated=0 unchanged=0
 ```
 
-`db/` 目录已在 `.gitignore` 中忽略，生成结果只保留在本地。
+`db/` 下已包含本次生成的数据库文件并纳入版本管理；也可随时运行 `update` 重新生成或更新，SQLite 临时文件已在 `.gitignore` 中忽略。
 
 ## 配置
 

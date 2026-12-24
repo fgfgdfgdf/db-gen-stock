@@ -122,4 +122,4 @@ docs(readme): 补充输出库结构与字段映射
 
 - 设计文档中的 30 天自动刷新尚未实现：`store.REFRESH_DAYS = 30` 已定义但 `has_data` 未做时间判断，当前等价于「成功抓取后永久跳过，除非 `--force`」。实现时需同步更新 README 的增量规则与验收步骤。
 - 自动化测试尚未建立，建议后续为 `load_config`、规范化逻辑、`upsert_dividends` 补充基于临时库的单元测试。
-- 仓库已通过 `.gitignore` 忽略 `.venv/`、`.openidea/`、`__pycache__/` 与 `db/` 生成产物；`db/` 默认不入库，如需随仓库发布预生成数据，应另行确认并调整忽略规则。
+- 仓库已通过 `.gitignore` 忽略 `.venv/`、`.openidea/`、`__pycache__/` 与 SQLite 临时文件；`db/*.db` 生成产物纳入版本管理，每次重新生成后需确认变更并一并提交。

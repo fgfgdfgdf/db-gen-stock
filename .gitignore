@@ -15,8 +15,10 @@ venv/
 .vscode/
 
 
-# 生成的数据库文件
-db/
+# 生成的数据库临时文件（db/*.db 已纳入版本管理）
+db/*.db-journal
+db/*.db-wal
+db/*.db-shm
 
 # 本地 IDE 数据
 .openidea/
