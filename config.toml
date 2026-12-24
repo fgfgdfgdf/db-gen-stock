@@ -1,24 +1,5608 @@
+# 金融（75 只）
 [[stocks]]
-code = "600938.SH"
-name = "中国海油"
-type = "type_cash"
+code = "000001.SZ"
+name = "平安银行"
+type = "type_finance"
 
 [[stocks]]
-code = "600941.SH"
-name = "中国移动"
-type = "type_cash"
+code = "000166.SZ"
+name = "申万宏源"
+type = "type_finance"
 
 [[stocks]]
-code = "601088.SH"
-name = "中国神华"
-type = "type_cash"
+code = "000563.SZ"
+name = "陕国投A"
+type = "type_finance"
 
 [[stocks]]
-code = "600900.SH"
-name = "长江电力"
-type = "type_cash"
+code = "000686.SZ"
+name = "东北证券"
+type = "type_finance"
+
+[[stocks]]
+code = "000728.SZ"
+name = "国元证券"
+type = "type_finance"
+
+[[stocks]]
+code = "000776.SZ"
+name = "广发证券"
+type = "type_finance"
+
+[[stocks]]
+code = "000783.SZ"
+name = "长江证券"
+type = "type_finance"
+
+[[stocks]]
+code = "000987.SZ"
+name = "越秀资本"
+type = "type_finance"
+
+[[stocks]]
+code = "001227.SZ"
+name = "兰州银行"
+type = "type_finance"
+
+[[stocks]]
+code = "002142.SZ"
+name = "宁波银行"
+type = "type_finance"
+
+[[stocks]]
+code = "002500.SZ"
+name = "山西证券"
+type = "type_finance"
+
+[[stocks]]
+code = "002673.SZ"
+name = "西部证券"
+type = "type_finance"
+
+[[stocks]]
+code = "002736.SZ"
+name = "国信证券"
+type = "type_finance"
+
+[[stocks]]
+code = "002807.SZ"
+name = "江阴银行"
+type = "type_finance"
+
+[[stocks]]
+code = "002839.SZ"
+name = "张家港行"
+type = "type_finance"
+
+[[stocks]]
+code = "002926.SZ"
+name = "华西证券"
+type = "type_finance"
+
+[[stocks]]
+code = "002939.SZ"
+name = "长城证券"
+type = "type_finance"
+
+[[stocks]]
+code = "002948.SZ"
+name = "青岛银行"
+type = "type_finance"
+
+[[stocks]]
+code = "002958.SZ"
+name = "青农商行"
+type = "type_finance"
+
+[[stocks]]
+code = "002961.SZ"
+name = "瑞达期货"
+type = "type_finance"
+
+[[stocks]]
+code = "002966.SZ"
+name = "苏州银行"
+type = "type_finance"
+
+[[stocks]]
+code = "600000.SH"
+name = "浦发银行"
+type = "type_finance"
+
+[[stocks]]
+code = "600015.SH"
+name = "华夏银行"
+type = "type_finance"
+
+[[stocks]]
+code = "600016.SH"
+name = "民生银行"
+type = "type_finance"
+
+[[stocks]]
+code = "600030.SH"
+name = "中信证券"
+type = "type_finance"
 
 [[stocks]]
 code = "600036.SH"
 name = "招商银行"
-type = "type_cash"
+type = "type_finance"
+
+[[stocks]]
+code = "600061.SH"
+name = "国投资本"
+type = "type_finance"
+
+[[stocks]]
+code = "600369.SH"
+name = "西南证券"
+type = "type_finance"
+
+[[stocks]]
+code = "600901.SH"
+name = "江苏金租"
+type = "type_finance"
+
+[[stocks]]
+code = "600906.SH"
+name = "财达证券"
+type = "type_finance"
+
+[[stocks]]
+code = "600908.SH"
+name = "无锡银行"
+type = "type_finance"
+
+[[stocks]]
+code = "600919.SH"
+name = "江苏银行"
+type = "type_finance"
+
+[[stocks]]
+code = "600926.SH"
+name = "杭州银行"
+type = "type_finance"
+
+[[stocks]]
+code = "600928.SH"
+name = "西安银行"
+type = "type_finance"
+
+[[stocks]]
+code = "600958.SH"
+name = "东方证券"
+type = "type_finance"
+
+[[stocks]]
+code = "600999.SH"
+name = "招商证券"
+type = "type_finance"
+
+[[stocks]]
+code = "601009.SH"
+name = "南京银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601077.SH"
+name = "渝农商行"
+type = "type_finance"
+
+[[stocks]]
+code = "601128.SH"
+name = "常熟银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601166.SH"
+name = "兴业银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601169.SH"
+name = "北京银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601211.SH"
+name = "国泰海通"
+type = "type_finance"
+
+[[stocks]]
+code = "601229.SH"
+name = "上海银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601236.SH"
+name = "红塔证券"
+type = "type_finance"
+
+[[stocks]]
+code = "601288.SH"
+name = "农业银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601318.SH"
+name = "中国平安"
+type = "type_finance"
+
+[[stocks]]
+code = "601319.SH"
+name = "中国人保"
+type = "type_finance"
+
+[[stocks]]
+code = "601328.SH"
+name = "交通银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601336.SH"
+name = "新华保险"
+type = "type_finance"
+
+[[stocks]]
+code = "601377.SH"
+name = "兴业证券"
+type = "type_finance"
+
+[[stocks]]
+code = "601398.SH"
+name = "工商银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601528.SH"
+name = "瑞丰银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601555.SH"
+name = "东吴证券"
+type = "type_finance"
+
+[[stocks]]
+code = "601577.SH"
+name = "长沙银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601601.SH"
+name = "中国太保"
+type = "type_finance"
+
+[[stocks]]
+code = "601628.SH"
+name = "中国人寿"
+type = "type_finance"
+
+[[stocks]]
+code = "601658.SH"
+name = "邮储银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601665.SH"
+name = "齐鲁银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601688.SH"
+name = "华泰证券"
+type = "type_finance"
+
+[[stocks]]
+code = "601788.SH"
+name = "光大证券"
+type = "type_finance"
+
+[[stocks]]
+code = "601818.SH"
+name = "光大银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601825.SH"
+name = "沪农商行"
+type = "type_finance"
+
+[[stocks]]
+code = "601838.SH"
+name = "成都银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601860.SH"
+name = "紫金银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601878.SH"
+name = "浙商证券"
+type = "type_finance"
+
+[[stocks]]
+code = "601881.SH"
+name = "中国银河"
+type = "type_finance"
+
+[[stocks]]
+code = "601901.SH"
+name = "方正证券"
+type = "type_finance"
+
+[[stocks]]
+code = "601916.SH"
+name = "浙商银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601939.SH"
+name = "建设银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601963.SH"
+name = "重庆银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601988.SH"
+name = "中国银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601990.SH"
+name = "南京证券"
+type = "type_finance"
+
+[[stocks]]
+code = "601997.SH"
+name = "贵阳银行"
+type = "type_finance"
+
+[[stocks]]
+code = "601998.SH"
+name = "中信银行"
+type = "type_finance"
+
+[[stocks]]
+code = "603323.SH"
+name = "苏农银行"
+type = "type_finance"
+
+# 医药生物（126 只）
+[[stocks]]
+code = "000028.SZ"
+name = "国药一致"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000153.SZ"
+name = "丰原药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000411.SZ"
+name = "英特集团"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000423.SZ"
+name = "东阿阿胶"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000513.SZ"
+name = "丽珠集团"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000538.SZ"
+name = "云南白药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000623.SZ"
+name = "吉林敖东"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000650.SZ"
+name = "仁和药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000788.SZ"
+name = "北大医药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000915.SZ"
+name = "华特达因"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000963.SZ"
+name = "华东医药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000989.SZ"
+name = "九芝堂"
+type = "type_healthcare"
+
+[[stocks]]
+code = "000999.SZ"
+name = "华润三九"
+type = "type_healthcare"
+
+[[stocks]]
+code = "001206.SZ"
+name = "依依股份"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002001.SZ"
+name = "新和成"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002007.SZ"
+name = "华兰生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002010.SZ"
+name = "传化智联"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002020.SZ"
+name = "京新药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002223.SZ"
+name = "鱼跃医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002275.SZ"
+name = "桂林三金"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002287.SZ"
+name = "奇正藏药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002294.SZ"
+name = "信立泰"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002332.SZ"
+name = "仙琚制药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002390.SZ"
+name = "信邦制药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002393.SZ"
+name = "力生制药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002432.SZ"
+name = "九安医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002550.SZ"
+name = "千红制药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002626.SZ"
+name = "金达威"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002653.SZ"
+name = "海思科"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002727.SZ"
+name = "一心堂"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002773.SZ"
+name = "康弘药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002788.SZ"
+name = "鹭燕医药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002817.SZ"
+name = "黄山胶囊"
+type = "type_healthcare"
+
+[[stocks]]
+code = "002864.SZ"
+name = "盘龙药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "003020.SZ"
+name = "立方制药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300003.SZ"
+name = "乐普医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300009.SZ"
+name = "安科生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300015.SZ"
+name = "爱尔眼科"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300039.SZ"
+name = "上海凯宝"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300181.SZ"
+name = "佐力药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300206.SZ"
+name = "理邦仪器"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300357.SZ"
+name = "我武生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300406.SZ"
+name = "九强生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300452.SZ"
+name = "山河药辅"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300453.SZ"
+name = "三鑫医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300519.SZ"
+name = "新光药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300529.SZ"
+name = "健帆生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300562.SZ"
+name = "乐心股份"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300573.SZ"
+name = "兴齐眼药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300653.SZ"
+name = "正海生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300685.SZ"
+name = "艾德生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300705.SZ"
+name = "九典制药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300760.SZ"
+name = "迈瑞医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300832.SZ"
+name = "新产业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300896.SZ"
+name = "爱美客"
+type = "type_healthcare"
+
+[[stocks]]
+code = "300981.SZ"
+name = "中红医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "301015.SZ"
+name = "百洋制药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "301047.SZ"
+name = "义翘神州"
+type = "type_healthcare"
+
+[[stocks]]
+code = "301087.SZ"
+name = "可孚医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "301166.SZ"
+name = "优宁维"
+type = "type_healthcare"
+
+[[stocks]]
+code = "301207.SZ"
+name = "华兰疫苗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "301277.SZ"
+name = "新天地"
+type = "type_healthcare"
+
+[[stocks]]
+code = "301301.SZ"
+name = "川宁生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "301331.SZ"
+name = "恩威医药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "301509.SZ"
+name = "金凯生科"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600062.SH"
+name = "华润双鹤"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600079.SH"
+name = "ST人福"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600085.SH"
+name = "同仁堂"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600211.SH"
+name = "西藏药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600216.SH"
+name = "浙江医药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600285.SH"
+name = "羚锐制药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600329.SH"
+name = "达仁堂"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600332.SH"
+name = "白云山"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600351.SH"
+name = "亚宝药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600380.SH"
+name = "健康元"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600420.SH"
+name = "国药现代"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600422.SH"
+name = "昆药集团"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600479.SH"
+name = "千金药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600511.SH"
+name = "国药股份"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600529.SH"
+name = "山东药玻"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600535.SH"
+name = "天士力"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600566.SH"
+name = "济川药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600572.SH"
+name = "康恩贝"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600713.SH"
+name = "南京医药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600750.SH"
+name = "华润江中"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600867.SH"
+name = "通化东宝"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600976.SH"
+name = "健民集团"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600993.SH"
+name = "马应龙"
+type = "type_healthcare"
+
+[[stocks]]
+code = "600998.SH"
+name = "九州通"
+type = "type_healthcare"
+
+[[stocks]]
+code = "601089.SH"
+name = "福元医药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "601607.SH"
+name = "上海医药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603102.SH"
+name = "百合股份"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603233.SH"
+name = "大参林"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603309.SH"
+name = "维力医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603367.SH"
+name = "辰欣药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603368.SH"
+name = "柳药集团"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603387.SH"
+name = "基蛋生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603658.SH"
+name = "安图生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603676.SH"
+name = "卫信康"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603811.SH"
+name = "诚意药业"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603882.SH"
+name = "金域医学"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603883.SH"
+name = "老百姓"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603939.SH"
+name = "益丰药房"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603987.SH"
+name = "康德莱"
+type = "type_healthcare"
+
+[[stocks]]
+code = "603998.SH"
+name = "方盛制药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "605116.SH"
+name = "奥锐特"
+type = "type_healthcare"
+
+[[stocks]]
+code = "605266.SH"
+name = "健之佳"
+type = "type_healthcare"
+
+[[stocks]]
+code = "605507.SH"
+name = "国邦医药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688016.SH"
+name = "心脉医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688075.SH"
+name = "安旭生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688105.SH"
+name = "诺唯赞"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688117.SH"
+name = "圣诺生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688193.SH"
+name = "仁度生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688236.SH"
+name = "春立医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688273.SH"
+name = "麦澜德"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688289.SH"
+name = "圣湘生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688314.SH"
+name = "康拓医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688358.SH"
+name = "祥生医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688366.SH"
+name = "昊海生科"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688389.SH"
+name = "普门科技"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688410.SH"
+name = "山外山"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688580.SH"
+name = "伟思医疗"
+type = "type_healthcare"
+
+[[stocks]]
+code = "688606.SH"
+name = "奥泰生物"
+type = "type_healthcare"
+
+[[stocks]]
+code = "920017.BJ"
+name = "星昊医药"
+type = "type_healthcare"
+
+[[stocks]]
+code = "920566.BJ"
+name = "梓橦宫"
+type = "type_healthcare"
+
+[[stocks]]
+code = "920656.BJ"
+name = "海昇药业"
+type = "type_healthcare"
+
+# 消费（240 只）
+[[stocks]]
+code = "000019.SZ"
+name = "深粮控股"
+type = "type_consumer"
+
+[[stocks]]
+code = "000333.SZ"
+name = "美的集团"
+type = "type_consumer"
+
+[[stocks]]
+code = "000419.SZ"
+name = "通程控股"
+type = "type_consumer"
+
+[[stocks]]
+code = "000521.SZ"
+name = "长虹美菱"
+type = "type_consumer"
+
+[[stocks]]
+code = "000529.SZ"
+name = "广弘控股"
+type = "type_consumer"
+
+[[stocks]]
+code = "000568.SZ"
+name = "泸州老窖"
+type = "type_consumer"
+
+[[stocks]]
+code = "000596.SZ"
+name = "古井贡酒"
+type = "type_consumer"
+
+[[stocks]]
+code = "000651.SZ"
+name = "格力电器"
+type = "type_consumer"
+
+[[stocks]]
+code = "000726.SZ"
+name = "鲁泰A"
+type = "type_consumer"
+
+[[stocks]]
+code = "000729.SZ"
+name = "燕京啤酒"
+type = "type_consumer"
+
+[[stocks]]
+code = "000848.SZ"
+name = "承德露露"
+type = "type_consumer"
+
+[[stocks]]
+code = "000850.SZ"
+name = "华茂股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "000858.SZ"
+name = "五粮液"
+type = "type_consumer"
+
+[[stocks]]
+code = "000895.SZ"
+name = "双汇发展"
+type = "type_consumer"
+
+[[stocks]]
+code = "000900.SZ"
+name = "现代投资"
+type = "type_consumer"
+
+[[stocks]]
+code = "000910.SZ"
+name = "大亚圣象"
+type = "type_consumer"
+
+[[stocks]]
+code = "000921.SZ"
+name = "海信家电"
+type = "type_consumer"
+
+[[stocks]]
+code = "001219.SZ"
+name = "青岛食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "001316.SZ"
+name = "润贝航科"
+type = "type_consumer"
+
+[[stocks]]
+code = "001318.SZ"
+name = "阳光乳业"
+type = "type_consumer"
+
+[[stocks]]
+code = "001323.SZ"
+name = "慕思股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "001338.SZ"
+name = "永顺泰"
+type = "type_consumer"
+
+[[stocks]]
+code = "001368.SZ"
+name = "通达创智"
+type = "type_consumer"
+
+[[stocks]]
+code = "001387.SZ"
+name = "雪祺电气"
+type = "type_consumer"
+
+[[stocks]]
+code = "002003.SZ"
+name = "伟星股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002014.SZ"
+name = "永新股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002032.SZ"
+name = "苏泊尔"
+type = "type_consumer"
+
+[[stocks]]
+code = "002033.SZ"
+name = "丽江股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002035.SZ"
+name = "华帝股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002078.SZ"
+name = "太阳纸业"
+type = "type_consumer"
+
+[[stocks]]
+code = "002083.SZ"
+name = "孚日股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002091.SZ"
+name = "江苏国泰"
+type = "type_consumer"
+
+[[stocks]]
+code = "002117.SZ"
+name = "东港股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002154.SZ"
+name = "报喜鸟"
+type = "type_consumer"
+
+[[stocks]]
+code = "002159.SZ"
+name = "三特索道"
+type = "type_consumer"
+
+[[stocks]]
+code = "002216.SZ"
+name = "三全食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "002228.SZ"
+name = "合兴包装"
+type = "type_consumer"
+
+[[stocks]]
+code = "002293.SZ"
+name = "罗莱生活"
+type = "type_consumer"
+
+[[stocks]]
+code = "002299.SZ"
+name = "圣农发展"
+type = "type_consumer"
+
+[[stocks]]
+code = "002303.SZ"
+name = "美盈森"
+type = "type_consumer"
+
+[[stocks]]
+code = "002304.SZ"
+name = "洋河股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002311.SZ"
+name = "海大集团"
+type = "type_consumer"
+
+[[stocks]]
+code = "002327.SZ"
+name = "富安娜"
+type = "type_consumer"
+
+[[stocks]]
+code = "002345.SZ"
+name = "潮宏基"
+type = "type_consumer"
+
+[[stocks]]
+code = "002394.SZ"
+name = "联发股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002404.SZ"
+name = "嘉欣丝绸"
+type = "type_consumer"
+
+[[stocks]]
+code = "002458.SZ"
+name = "益生股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002461.SZ"
+name = "珠江啤酒"
+type = "type_consumer"
+
+[[stocks]]
+code = "002489.SZ"
+name = "浙江永强"
+type = "type_consumer"
+
+[[stocks]]
+code = "002507.SZ"
+name = "涪陵榨菜"
+type = "type_consumer"
+
+[[stocks]]
+code = "002508.SZ"
+name = "老板电器"
+type = "type_consumer"
+
+[[stocks]]
+code = "002521.SZ"
+name = "齐峰新材"
+type = "type_consumer"
+
+[[stocks]]
+code = "002543.SZ"
+name = "万和电气"
+type = "type_consumer"
+
+[[stocks]]
+code = "002556.SZ"
+name = "辉隆股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002557.SZ"
+name = "洽洽食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "002563.SZ"
+name = "森马服饰"
+type = "type_consumer"
+
+[[stocks]]
+code = "002572.SZ"
+name = "索菲亚"
+type = "type_consumer"
+
+[[stocks]]
+code = "002582.SZ"
+name = "好想你"
+type = "type_consumer"
+
+[[stocks]]
+code = "002612.SZ"
+name = "朗姿股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002688.SZ"
+name = "金河生物"
+type = "type_consumer"
+
+[[stocks]]
+code = "002697.SZ"
+name = "红旗连锁"
+type = "type_consumer"
+
+[[stocks]]
+code = "002701.SZ"
+name = "奥瑞金"
+type = "type_consumer"
+
+[[stocks]]
+code = "002705.SZ"
+name = "新宝股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002746.SZ"
+name = "仙坛股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002752.SZ"
+name = "昇兴股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002763.SZ"
+name = "汇洁股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "002772.SZ"
+name = "众兴菌业"
+type = "type_consumer"
+
+[[stocks]]
+code = "002811.SZ"
+name = "郑中设计"
+type = "type_consumer"
+
+[[stocks]]
+code = "002818.SZ"
+name = "富森美"
+type = "type_consumer"
+
+[[stocks]]
+code = "002831.SZ"
+name = "裕同科技"
+type = "type_consumer"
+
+[[stocks]]
+code = "002832.SZ"
+name = "比音勒芬"
+type = "type_consumer"
+
+[[stocks]]
+code = "002836.SZ"
+name = "新宏泽"
+type = "type_consumer"
+
+[[stocks]]
+code = "002847.SZ"
+name = "盐津铺子"
+type = "type_consumer"
+
+[[stocks]]
+code = "002852.SZ"
+name = "道道全"
+type = "type_consumer"
+
+[[stocks]]
+code = "002867.SZ"
+name = "周大生"
+type = "type_consumer"
+
+[[stocks]]
+code = "002946.SZ"
+name = "新乳业"
+type = "type_consumer"
+
+[[stocks]]
+code = "002956.SZ"
+name = "西麦食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "002959.SZ"
+name = "小熊电器"
+type = "type_consumer"
+
+[[stocks]]
+code = "002991.SZ"
+name = "甘源食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "003000.SZ"
+name = "劲仔食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "003003.SZ"
+name = "天元股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "003006.SZ"
+name = "百亚股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "003008.SZ"
+name = "开普检测"
+type = "type_consumer"
+
+[[stocks]]
+code = "300119.SZ"
+name = "瑞普生物"
+type = "type_consumer"
+
+[[stocks]]
+code = "300138.SZ"
+name = "晨光生物"
+type = "type_consumer"
+
+[[stocks]]
+code = "300144.SZ"
+name = "宋城演艺"
+type = "type_consumer"
+
+[[stocks]]
+code = "300146.SZ"
+name = "汤臣倍健"
+type = "type_consumer"
+
+[[stocks]]
+code = "300284.SZ"
+name = "苏交科"
+type = "type_consumer"
+
+[[stocks]]
+code = "300384.SZ"
+name = "三联虹普"
+type = "type_consumer"
+
+[[stocks]]
+code = "300501.SZ"
+name = "海顺新材"
+type = "type_consumer"
+
+[[stocks]]
+code = "300564.SZ"
+name = "筑博设计"
+type = "type_consumer"
+
+[[stocks]]
+code = "300577.SZ"
+name = "开润股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "300616.SZ"
+name = "尚品宅配"
+type = "type_consumer"
+
+[[stocks]]
+code = "300622.SZ"
+name = "博士眼镜"
+type = "type_consumer"
+
+[[stocks]]
+code = "300729.SZ"
+name = "乐歌股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "300815.SZ"
+name = "玉禾田"
+type = "type_consumer"
+
+[[stocks]]
+code = "300824.SZ"
+name = "北鼎股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "300871.SZ"
+name = "回盛生物"
+type = "type_consumer"
+
+[[stocks]]
+code = "300888.SZ"
+name = "稳健医疗"
+type = "type_consumer"
+
+[[stocks]]
+code = "300898.SZ"
+name = "熊猫乳品"
+type = "type_consumer"
+
+[[stocks]]
+code = "300908.SZ"
+name = "仲景食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "300973.SZ"
+name = "立高食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "300979.SZ"
+name = "华利集团"
+type = "type_consumer"
+
+[[stocks]]
+code = "301026.SZ"
+name = "浩通科技"
+type = "type_consumer"
+
+[[stocks]]
+code = "301058.SZ"
+name = "中粮科工"
+type = "type_consumer"
+
+[[stocks]]
+code = "301088.SZ"
+name = "戎美股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "301113.SZ"
+name = "雅艺科技"
+type = "type_consumer"
+
+[[stocks]]
+code = "301156.SZ"
+name = "美农生物"
+type = "type_consumer"
+
+[[stocks]]
+code = "301177.SZ"
+name = "迪阿股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "301206.SZ"
+name = "三元生物"
+type = "type_consumer"
+
+[[stocks]]
+code = "301223.SZ"
+name = "中荣股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "301276.SZ"
+name = "嘉曼服饰"
+type = "type_consumer"
+
+[[stocks]]
+code = "301332.SZ"
+name = "德尔玛"
+type = "type_consumer"
+
+[[stocks]]
+code = "301362.SZ"
+name = "民爆光电"
+type = "type_consumer"
+
+[[stocks]]
+code = "600060.SH"
+name = "海信视像"
+type = "type_consumer"
+
+[[stocks]]
+code = "600132.SH"
+name = "重庆啤酒"
+type = "type_consumer"
+
+[[stocks]]
+code = "600177.SH"
+name = "雅戈尔"
+type = "type_consumer"
+
+[[stocks]]
+code = "600197.SH"
+name = "伊力特"
+type = "type_consumer"
+
+[[stocks]]
+code = "600210.SH"
+name = "紫江企业"
+type = "type_consumer"
+
+[[stocks]]
+code = "600251.SH"
+name = "新疆冠农"
+type = "type_consumer"
+
+[[stocks]]
+code = "600258.SH"
+name = "首旅酒店"
+type = "type_consumer"
+
+[[stocks]]
+code = "600261.SH"
+name = "阳光照明"
+type = "type_consumer"
+
+[[stocks]]
+code = "600300.SH"
+name = "维维股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "600398.SH"
+name = "海澜之家"
+type = "type_consumer"
+
+[[stocks]]
+code = "600415.SH"
+name = "小商品城"
+type = "type_consumer"
+
+[[stocks]]
+code = "600519.SH"
+name = "贵州茅台"
+type = "type_consumer"
+
+[[stocks]]
+code = "600598.SH"
+name = "北大荒"
+type = "type_consumer"
+
+[[stocks]]
+code = "600600.SH"
+name = "青岛啤酒"
+type = "type_consumer"
+
+[[stocks]]
+code = "600612.SH"
+name = "老凤祥"
+type = "type_consumer"
+
+[[stocks]]
+code = "600648.SH"
+name = "外高桥"
+type = "type_consumer"
+
+[[stocks]]
+code = "600662.SH"
+name = "外服控股"
+type = "type_consumer"
+
+[[stocks]]
+code = "600690.SH"
+name = "海尔智家"
+type = "type_consumer"
+
+[[stocks]]
+code = "600694.SH"
+name = "大商股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "600710.SH"
+name = "苏美达"
+type = "type_consumer"
+
+[[stocks]]
+code = "600729.SH"
+name = "重百集团"
+type = "type_consumer"
+
+[[stocks]]
+code = "600737.SH"
+name = "中粮糖业"
+type = "type_consumer"
+
+[[stocks]]
+code = "600738.SH"
+name = "丽尚国潮"
+type = "type_consumer"
+
+[[stocks]]
+code = "600754.SH"
+name = "锦江酒店"
+type = "type_consumer"
+
+[[stocks]]
+code = "600755.SH"
+name = "厦门国贸"
+type = "type_consumer"
+
+[[stocks]]
+code = "600790.SH"
+name = "轻纺城"
+type = "type_consumer"
+
+[[stocks]]
+code = "600809.SH"
+name = "山西汾酒"
+type = "type_consumer"
+
+[[stocks]]
+code = "600826.SH"
+name = "兰生股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "600827.SH"
+name = "百联股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "600854.SH"
+name = "春兰股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "600861.SH"
+name = "北京人力"
+type = "type_consumer"
+
+[[stocks]]
+code = "600866.SH"
+name = "星湖科技"
+type = "type_consumer"
+
+[[stocks]]
+code = "600872.SH"
+name = "中炬高新"
+type = "type_consumer"
+
+[[stocks]]
+code = "600873.SH"
+name = "梅花生物"
+type = "type_consumer"
+
+[[stocks]]
+code = "600887.SH"
+name = "伊利股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "600916.SH"
+name = "中国黄金"
+type = "type_consumer"
+
+[[stocks]]
+code = "600983.SH"
+name = "惠而浦"
+type = "type_consumer"
+
+[[stocks]]
+code = "600987.SH"
+name = "航民股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "601007.SH"
+name = "金陵饭店"
+type = "type_consumer"
+
+[[stocks]]
+code = "601061.SH"
+name = "中信金属"
+type = "type_consumer"
+
+[[stocks]]
+code = "601339.SH"
+name = "百隆东方"
+type = "type_consumer"
+
+[[stocks]]
+code = "601366.SH"
+name = "利群股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "601566.SH"
+name = "九牧王"
+type = "type_consumer"
+
+[[stocks]]
+code = "601952.SH"
+name = "苏垦农发"
+type = "type_consumer"
+
+[[stocks]]
+code = "603018.SH"
+name = "华设集团"
+type = "type_consumer"
+
+[[stocks]]
+code = "603027.SH"
+name = "千禾味业"
+type = "type_consumer"
+
+[[stocks]]
+code = "603043.SH"
+name = "广州酒家"
+type = "type_consumer"
+
+[[stocks]]
+code = "603071.SH"
+name = "物产环能"
+type = "type_consumer"
+
+[[stocks]]
+code = "603075.SH"
+name = "热威股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "603101.SH"
+name = "汇嘉时代"
+type = "type_consumer"
+
+[[stocks]]
+code = "603116.SH"
+name = "红蜻蜓"
+type = "type_consumer"
+
+[[stocks]]
+code = "603136.SH"
+name = "天目湖"
+type = "type_consumer"
+
+[[stocks]]
+code = "603153.SH"
+name = "上海建科"
+type = "type_consumer"
+
+[[stocks]]
+code = "603156.SH"
+name = "养元饮品"
+type = "type_consumer"
+
+[[stocks]]
+code = "603165.SH"
+name = "荣晟环保"
+type = "type_consumer"
+
+[[stocks]]
+code = "603170.SH"
+name = "宝立食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "603182.SH"
+name = "嘉华股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "603198.SH"
+name = "迎驾贡酒"
+type = "type_consumer"
+
+[[stocks]]
+code = "603199.SH"
+name = "九华旅游"
+type = "type_consumer"
+
+[[stocks]]
+code = "603214.SH"
+name = "爱婴室"
+type = "type_consumer"
+
+[[stocks]]
+code = "603231.SH"
+name = "索宝蛋白"
+type = "type_consumer"
+
+[[stocks]]
+code = "603235.SH"
+name = "天新药业"
+type = "type_consumer"
+
+[[stocks]]
+code = "603237.SH"
+name = "五芳斋"
+type = "type_consumer"
+
+[[stocks]]
+code = "603238.SH"
+name = "诺邦股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "603288.SH"
+name = "海天味业"
+type = "type_consumer"
+
+[[stocks]]
+code = "603307.SH"
+name = "扬州金泉"
+type = "type_consumer"
+
+[[stocks]]
+code = "603317.SH"
+name = "天味食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "603326.SH"
+name = "我乐家居"
+type = "type_consumer"
+
+[[stocks]]
+code = "603345.SH"
+name = "安井食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "603357.SH"
+name = "设计总院"
+type = "type_consumer"
+
+[[stocks]]
+code = "603365.SH"
+name = "水星家纺"
+type = "type_consumer"
+
+[[stocks]]
+code = "603369.SH"
+name = "今世缘"
+type = "type_consumer"
+
+[[stocks]]
+code = "603408.SH"
+name = "建霖家居"
+type = "type_consumer"
+
+[[stocks]]
+code = "603511.SH"
+name = "爱慕股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "603515.SH"
+name = "欧普照明"
+type = "type_consumer"
+
+[[stocks]]
+code = "603518.SH"
+name = "锦泓集团"
+type = "type_consumer"
+
+[[stocks]]
+code = "603519.SH"
+name = "立霸股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "603551.SH"
+name = "奥普科技"
+type = "type_consumer"
+
+[[stocks]]
+code = "603558.SH"
+name = "健盛集团"
+type = "type_consumer"
+
+[[stocks]]
+code = "603566.SH"
+name = "普莱柯"
+type = "type_consumer"
+
+[[stocks]]
+code = "603579.SH"
+name = "荣泰健康"
+type = "type_consumer"
+
+[[stocks]]
+code = "603587.SH"
+name = "地素时尚"
+type = "type_consumer"
+
+[[stocks]]
+code = "603589.SH"
+name = "口子窖"
+type = "type_consumer"
+
+[[stocks]]
+code = "603600.SH"
+name = "永艺股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "603607.SH"
+name = "京华激光"
+type = "type_consumer"
+
+[[stocks]]
+code = "603682.SH"
+name = "锦和商管"
+type = "type_consumer"
+
+[[stocks]]
+code = "603697.SH"
+name = "有友食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "603708.SH"
+name = "家家悦"
+type = "type_consumer"
+
+[[stocks]]
+code = "603719.SH"
+name = "良品铺子"
+type = "type_consumer"
+
+[[stocks]]
+code = "603733.SH"
+name = "仙鹤股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "603801.SH"
+name = "志邦家居"
+type = "type_consumer"
+
+[[stocks]]
+code = "603808.SH"
+name = "歌力思"
+type = "type_consumer"
+
+[[stocks]]
+code = "603816.SH"
+name = "顾家家居"
+type = "type_consumer"
+
+[[stocks]]
+code = "603833.SH"
+name = "欧派家居"
+type = "type_consumer"
+
+[[stocks]]
+code = "603866.SH"
+name = "桃李面包"
+type = "type_consumer"
+
+[[stocks]]
+code = "603868.SH"
+name = "飞科电器"
+type = "type_consumer"
+
+[[stocks]]
+code = "603877.SH"
+name = "太平鸟"
+type = "type_consumer"
+
+[[stocks]]
+code = "603886.SH"
+name = "元祖股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "603889.SH"
+name = "新澳股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "603899.SH"
+name = "晨光股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "603919.SH"
+name = "金徽酒"
+type = "type_consumer"
+
+[[stocks]]
+code = "603992.SH"
+name = "松霖科技"
+type = "type_consumer"
+
+[[stocks]]
+code = "605003.SH"
+name = "众望布艺"
+type = "type_consumer"
+
+[[stocks]]
+code = "605009.SH"
+name = "豪悦护理"
+type = "type_consumer"
+
+[[stocks]]
+code = "605077.SH"
+name = "华康股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "605089.SH"
+name = "味知香"
+type = "type_consumer"
+
+[[stocks]]
+code = "605099.SH"
+name = "共创草坪"
+type = "type_consumer"
+
+[[stocks]]
+code = "605155.SH"
+name = "西大门"
+type = "type_consumer"
+
+[[stocks]]
+code = "605299.SH"
+name = "舒华体育"
+type = "type_consumer"
+
+[[stocks]]
+code = "605337.SH"
+name = "李子园"
+type = "type_consumer"
+
+[[stocks]]
+code = "605338.SH"
+name = "巴比食品"
+type = "type_consumer"
+
+[[stocks]]
+code = "605377.SH"
+name = "华旺科技"
+type = "type_consumer"
+
+[[stocks]]
+code = "605499.SH"
+name = "东鹏饮料"
+type = "type_consumer"
+
+[[stocks]]
+code = "605555.SH"
+name = "德昌股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "605599.SH"
+name = "菜百股份"
+type = "type_consumer"
+
+[[stocks]]
+code = "688334.SH"
+name = "西高院"
+type = "type_consumer"
+
+[[stocks]]
+code = "688526.SH"
+name = "科前生物"
+type = "type_consumer"
+
+[[stocks]]
+code = "920075.BJ"
+name = "柏星龙"
+type = "type_consumer"
+
+[[stocks]]
+code = "920208.BJ"
+name = "青矩技术"
+type = "type_consumer"
+
+[[stocks]]
+code = "920273.BJ"
+name = "一致魔芋"
+type = "type_consumer"
+
+[[stocks]]
+code = "920718.BJ"
+name = "合肥高科"
+type = "type_consumer"
+
+[[stocks]]
+code = "920726.BJ"
+name = "朱老六"
+type = "type_consumer"
+
+[[stocks]]
+code = "920729.BJ"
+name = "永顺生物"
+type = "type_consumer"
+
+[[stocks]]
+code = "920753.BJ"
+name = "天纺标"
+type = "type_consumer"
+
+[[stocks]]
+code = "920892.BJ"
+name = "广咨国际"
+type = "type_consumer"
+
+[[stocks]]
+code = "920926.BJ"
+name = "鸿智科技"
+type = "type_consumer"
+
+# 能源与公用事业（99 只）
+[[stocks]]
+code = "000027.SZ"
+name = "深圳能源"
+type = "type_energy"
+
+[[stocks]]
+code = "000407.SZ"
+name = "胜利股份"
+type = "type_energy"
+
+[[stocks]]
+code = "000531.SZ"
+name = "穗恒运A"
+type = "type_energy"
+
+[[stocks]]
+code = "000543.SZ"
+name = "皖能电力"
+type = "type_energy"
+
+[[stocks]]
+code = "000544.SZ"
+name = "中原环保"
+type = "type_energy"
+
+[[stocks]]
+code = "000554.SZ"
+name = "泰山石油"
+type = "type_energy"
+
+[[stocks]]
+code = "000598.SZ"
+name = "兴蓉环境"
+type = "type_energy"
+
+[[stocks]]
+code = "000600.SZ"
+name = "建投能源"
+type = "type_energy"
+
+[[stocks]]
+code = "000685.SZ"
+name = "中山公用"
+type = "type_energy"
+
+[[stocks]]
+code = "000690.SZ"
+name = "宝新能源"
+type = "type_energy"
+
+[[stocks]]
+code = "000791.SZ"
+name = "甘肃能源"
+type = "type_energy"
+
+[[stocks]]
+code = "000883.SZ"
+name = "湖北能源"
+type = "type_energy"
+
+[[stocks]]
+code = "000885.SZ"
+name = "城发环境"
+type = "type_energy"
+
+[[stocks]]
+code = "000899.SZ"
+name = "赣能股份"
+type = "type_energy"
+
+[[stocks]]
+code = "000937.SZ"
+name = "冀中能源"
+type = "type_energy"
+
+[[stocks]]
+code = "001230.SZ"
+name = "劲旅环境"
+type = "type_energy"
+
+[[stocks]]
+code = "001286.SZ"
+name = "陕西能源"
+type = "type_energy"
+
+[[stocks]]
+code = "001299.SZ"
+name = "美能能源"
+type = "type_energy"
+
+[[stocks]]
+code = "001376.SZ"
+name = "百通能源"
+type = "type_energy"
+
+[[stocks]]
+code = "002039.SZ"
+name = "黔源电力"
+type = "type_energy"
+
+[[stocks]]
+code = "002128.SZ"
+name = "电投能源"
+type = "type_energy"
+
+[[stocks]]
+code = "002266.SZ"
+name = "浙富控股"
+type = "type_energy"
+
+[[stocks]]
+code = "002267.SZ"
+name = "陕天然气"
+type = "type_energy"
+
+[[stocks]]
+code = "002430.SZ"
+name = "杭氧股份"
+type = "type_energy"
+
+[[stocks]]
+code = "002479.SZ"
+name = "富春环保"
+type = "type_energy"
+
+[[stocks]]
+code = "002608.SZ"
+name = "江苏国信"
+type = "type_energy"
+
+[[stocks]]
+code = "002911.SZ"
+name = "佛燃能源"
+type = "type_energy"
+
+[[stocks]]
+code = "003027.SZ"
+name = "同兴科技"
+type = "type_energy"
+
+[[stocks]]
+code = "300172.SZ"
+name = "中电环保"
+type = "type_energy"
+
+[[stocks]]
+code = "300335.SZ"
+name = "迪森股份"
+type = "type_energy"
+
+[[stocks]]
+code = "300664.SZ"
+name = "鹏鹞环保"
+type = "type_energy"
+
+[[stocks]]
+code = "300864.SZ"
+name = "南大环境"
+type = "type_energy"
+
+[[stocks]]
+code = "301109.SZ"
+name = "军信股份"
+type = "type_energy"
+
+[[stocks]]
+code = "301175.SZ"
+name = "中科环保"
+type = "type_energy"
+
+[[stocks]]
+code = "301203.SZ"
+name = "国泰环保"
+type = "type_energy"
+
+[[stocks]]
+code = "600008.SH"
+name = "首创环保"
+type = "type_energy"
+
+[[stocks]]
+code = "600011.SH"
+name = "华能国际"
+type = "type_energy"
+
+[[stocks]]
+code = "600021.SH"
+name = "上海电力"
+type = "type_energy"
+
+[[stocks]]
+code = "600023.SH"
+name = "浙能电力"
+type = "type_energy"
+
+[[stocks]]
+code = "600027.SH"
+name = "华电国际"
+type = "type_energy"
+
+[[stocks]]
+code = "600028.SH"
+name = "中国石化"
+type = "type_energy"
+
+[[stocks]]
+code = "600098.SH"
+name = "广州发展"
+type = "type_energy"
+
+[[stocks]]
+code = "600116.SH"
+name = "三峡水利"
+type = "type_energy"
+
+[[stocks]]
+code = "600133.SH"
+name = "东湖高新"
+type = "type_energy"
+
+[[stocks]]
+code = "600167.SH"
+name = "联美控股"
+type = "type_energy"
+
+[[stocks]]
+code = "600188.SH"
+name = "兖矿能源"
+type = "type_energy"
+
+[[stocks]]
+code = "600236.SH"
+name = "桂冠电力"
+type = "type_energy"
+
+[[stocks]]
+code = "600283.SH"
+name = "钱江水利"
+type = "type_energy"
+
+[[stocks]]
+code = "600323.SH"
+name = "瀚蓝环境"
+type = "type_energy"
+
+[[stocks]]
+code = "600348.SH"
+name = "华阳股份"
+type = "type_energy"
+
+[[stocks]]
+code = "600461.SH"
+name = "洪城环境"
+type = "type_energy"
+
+[[stocks]]
+code = "600475.SH"
+name = "华光环能"
+type = "type_energy"
+
+[[stocks]]
+code = "600483.SH"
+name = "福能股份"
+type = "type_energy"
+
+[[stocks]]
+code = "600508.SH"
+name = "上海能源"
+type = "type_energy"
+
+[[stocks]]
+code = "600546.SH"
+name = "山煤国际"
+type = "type_energy"
+
+[[stocks]]
+code = "600578.SH"
+name = "京能电力"
+type = "type_energy"
+
+[[stocks]]
+code = "600583.SH"
+name = "海油工程"
+type = "type_energy"
+
+[[stocks]]
+code = "600642.SH"
+name = "申能股份"
+type = "type_energy"
+
+[[stocks]]
+code = "600674.SH"
+name = "川投能源"
+type = "type_energy"
+
+[[stocks]]
+code = "600681.SH"
+name = "百川能源"
+type = "type_energy"
+
+[[stocks]]
+code = "600795.SH"
+name = "国电电力"
+type = "type_energy"
+
+[[stocks]]
+code = "600803.SH"
+name = "新奥股份"
+type = "type_energy"
+
+[[stocks]]
+code = "600863.SH"
+name = "华能蒙电"
+type = "type_energy"
+
+[[stocks]]
+code = "600874.SH"
+name = "创业环保"
+type = "type_energy"
+
+[[stocks]]
+code = "600886.SH"
+name = "国投电力"
+type = "type_energy"
+
+[[stocks]]
+code = "600900.SH"
+name = "长江电力"
+type = "type_energy"
+
+[[stocks]]
+code = "600938.SH"
+name = "中国海油"
+type = "type_energy"
+
+[[stocks]]
+code = "600956.SH"
+name = "新天绿能"
+type = "type_energy"
+
+[[stocks]]
+code = "600968.SH"
+name = "海油发展"
+type = "type_energy"
+
+[[stocks]]
+code = "600971.SH"
+name = "恒源煤电"
+type = "type_energy"
+
+[[stocks]]
+code = "600982.SH"
+name = "宁波能源"
+type = "type_energy"
+
+[[stocks]]
+code = "600985.SH"
+name = "淮北矿业"
+type = "type_energy"
+
+[[stocks]]
+code = "601001.SH"
+name = "晋控煤业"
+type = "type_energy"
+
+[[stocks]]
+code = "601033.SH"
+name = "永兴股份"
+type = "type_energy"
+
+[[stocks]]
+code = "601088.SH"
+name = "中国神华"
+type = "type_energy"
+
+[[stocks]]
+code = "601101.SH"
+name = "昊华能源"
+type = "type_energy"
+
+[[stocks]]
+code = "601139.SH"
+name = "深圳燃气"
+type = "type_energy"
+
+[[stocks]]
+code = "601158.SH"
+name = "重庆水务"
+type = "type_energy"
+
+[[stocks]]
+code = "601199.SH"
+name = "江南水务"
+type = "type_energy"
+
+[[stocks]]
+code = "601200.SH"
+name = "上海环境"
+type = "type_energy"
+
+[[stocks]]
+code = "601225.SH"
+name = "陕西煤业"
+type = "type_energy"
+
+[[stocks]]
+code = "601330.SH"
+name = "绿色动力"
+type = "type_energy"
+
+[[stocks]]
+code = "601808.SH"
+name = "中海油服"
+type = "type_energy"
+
+[[stocks]]
+code = "601827.SH"
+name = "三峰环境"
+type = "type_energy"
+
+[[stocks]]
+code = "601857.SH"
+name = "中国石油"
+type = "type_energy"
+
+[[stocks]]
+code = "601898.SH"
+name = "中煤能源"
+type = "type_energy"
+
+[[stocks]]
+code = "601969.SH"
+name = "海南矿业"
+type = "type_energy"
+
+[[stocks]]
+code = "601985.SH"
+name = "中国核电"
+type = "type_energy"
+
+[[stocks]]
+code = "601991.SH"
+name = "大唐发电"
+type = "type_energy"
+
+[[stocks]]
+code = "603053.SH"
+name = "成都燃气"
+type = "type_energy"
+
+[[stocks]]
+code = "603291.SH"
+name = "联合水务"
+type = "type_energy"
+
+[[stocks]]
+code = "603568.SH"
+name = "伟明环保"
+type = "type_energy"
+
+[[stocks]]
+code = "603588.SH"
+name = "高能时代"
+type = "type_energy"
+
+[[stocks]]
+code = "603689.SH"
+name = "皖天然气"
+type = "type_energy"
+
+[[stocks]]
+code = "603706.SH"
+name = "东方环宇"
+type = "type_energy"
+
+[[stocks]]
+code = "605028.SH"
+name = "世茂能源"
+type = "type_energy"
+
+[[stocks]]
+code = "605162.SH"
+name = "新中港"
+type = "type_energy"
+
+[[stocks]]
+code = "605580.SH"
+name = "恒盛能源"
+type = "type_energy"
+
+[[stocks]]
+code = "688466.SH"
+name = "金科环境"
+type = "type_energy"
+
+# 材料（170 只）
+[[stocks]]
+code = "000408.SZ"
+name = "藏格矿业"
+type = "type_materials"
+
+[[stocks]]
+code = "000422.SZ"
+name = "湖北宜化"
+type = "type_materials"
+
+[[stocks]]
+code = "000589.SZ"
+name = "贵州轮胎"
+type = "type_materials"
+
+[[stocks]]
+code = "000612.SZ"
+name = "焦作万方"
+type = "type_materials"
+
+[[stocks]]
+code = "000630.SZ"
+name = "铜陵有色"
+type = "type_materials"
+
+[[stocks]]
+code = "000655.SZ"
+name = "金岭矿业"
+type = "type_materials"
+
+[[stocks]]
+code = "000672.SZ"
+name = "上峰材料"
+type = "type_materials"
+
+[[stocks]]
+code = "000683.SZ"
+name = "博源化工"
+type = "type_materials"
+
+[[stocks]]
+code = "000703.SZ"
+name = "恒逸石化"
+type = "type_materials"
+
+[[stocks]]
+code = "000708.SZ"
+name = "中信特钢"
+type = "type_materials"
+
+[[stocks]]
+code = "000709.SZ"
+name = "河钢股份"
+type = "type_materials"
+
+[[stocks]]
+code = "000778.SZ"
+name = "新兴铸管"
+type = "type_materials"
+
+[[stocks]]
+code = "000786.SZ"
+name = "北新建材"
+type = "type_materials"
+
+[[stocks]]
+code = "000789.SZ"
+name = "万年青"
+type = "type_materials"
+
+[[stocks]]
+code = "000807.SZ"
+name = "云铝股份"
+type = "type_materials"
+
+[[stocks]]
+code = "000830.SZ"
+name = "鲁西化工"
+type = "type_materials"
+
+[[stocks]]
+code = "000878.SZ"
+name = "云南铜业"
+type = "type_materials"
+
+[[stocks]]
+code = "000920.SZ"
+name = "沃顿科技"
+type = "type_materials"
+
+[[stocks]]
+code = "000923.SZ"
+name = "河钢资源"
+type = "type_materials"
+
+[[stocks]]
+code = "000932.SZ"
+name = "华菱钢铁"
+type = "type_materials"
+
+[[stocks]]
+code = "000933.SZ"
+name = "神火股份"
+type = "type_materials"
+
+[[stocks]]
+code = "001207.SZ"
+name = "联科科技"
+type = "type_materials"
+
+[[stocks]]
+code = "001216.SZ"
+name = "华瓷股份"
+type = "type_materials"
+
+[[stocks]]
+code = "001218.SZ"
+name = "丽臣实业"
+type = "type_materials"
+
+[[stocks]]
+code = "001328.SZ"
+name = "登康口腔"
+type = "type_materials"
+
+[[stocks]]
+code = "001333.SZ"
+name = "光华股份"
+type = "type_materials"
+
+[[stocks]]
+code = "001378.SZ"
+name = "德冠新材"
+type = "type_materials"
+
+[[stocks]]
+code = "002043.SZ"
+name = "兔宝宝"
+type = "type_materials"
+
+[[stocks]]
+code = "002057.SZ"
+name = "中钢天源"
+type = "type_materials"
+
+[[stocks]]
+code = "002064.SZ"
+name = "华峰化学"
+type = "type_materials"
+
+[[stocks]]
+code = "002088.SZ"
+name = "鲁阳节能"
+type = "type_materials"
+
+[[stocks]]
+code = "002096.SZ"
+name = "易普力"
+type = "type_materials"
+
+[[stocks]]
+code = "002170.SZ"
+name = "芭田股份"
+type = "type_materials"
+
+[[stocks]]
+code = "002206.SZ"
+name = "海利得"
+type = "type_materials"
+
+[[stocks]]
+code = "002215.SZ"
+name = "诺普信"
+type = "type_materials"
+
+[[stocks]]
+code = "002233.SZ"
+name = "塔牌集团"
+type = "type_materials"
+
+[[stocks]]
+code = "002250.SZ"
+name = "联化科技"
+type = "type_materials"
+
+[[stocks]]
+code = "002274.SZ"
+name = "华昌化工"
+type = "type_materials"
+
+[[stocks]]
+code = "002312.SZ"
+name = "川发龙蟒"
+type = "type_materials"
+
+[[stocks]]
+code = "002318.SZ"
+name = "久立特材"
+type = "type_materials"
+
+[[stocks]]
+code = "002372.SZ"
+name = "伟星新材"
+type = "type_materials"
+
+[[stocks]]
+code = "002395.SZ"
+name = "双象股份"
+type = "type_materials"
+
+[[stocks]]
+code = "002398.SZ"
+name = "垒知集团"
+type = "type_materials"
+
+[[stocks]]
+code = "002469.SZ"
+name = "三维化学"
+type = "type_materials"
+
+[[stocks]]
+code = "002478.SZ"
+name = "常宝股份"
+type = "type_materials"
+
+[[stocks]]
+code = "002532.SZ"
+name = "天山铝业"
+type = "type_materials"
+
+[[stocks]]
+code = "002540.SZ"
+name = "亚太科技"
+type = "type_materials"
+
+[[stocks]]
+code = "002545.SZ"
+name = "东方铁塔"
+type = "type_materials"
+
+[[stocks]]
+code = "002588.SZ"
+name = "史丹利"
+type = "type_materials"
+
+[[stocks]]
+code = "002601.SZ"
+name = "龙佰集团"
+type = "type_materials"
+
+[[stocks]]
+code = "002632.SZ"
+name = "道明光学"
+type = "type_materials"
+
+[[stocks]]
+code = "002683.SZ"
+name = "广东宏大"
+type = "type_materials"
+
+[[stocks]]
+code = "002734.SZ"
+name = "利民股份"
+type = "type_materials"
+
+[[stocks]]
+code = "002749.SZ"
+name = "国光股份"
+type = "type_materials"
+
+[[stocks]]
+code = "002756.SZ"
+name = "永兴材料"
+type = "type_materials"
+
+[[stocks]]
+code = "002758.SZ"
+name = "浙农股份"
+type = "type_materials"
+
+[[stocks]]
+code = "002810.SZ"
+name = "山东赫达"
+type = "type_materials"
+
+[[stocks]]
+code = "002895.SZ"
+name = "川恒股份"
+type = "type_materials"
+
+[[stocks]]
+code = "002942.SZ"
+name = "新农股份"
+type = "type_materials"
+
+[[stocks]]
+code = "002996.SZ"
+name = "顺博合金"
+type = "type_materials"
+
+[[stocks]]
+code = "002998.SZ"
+name = "优彩资源"
+type = "type_materials"
+
+[[stocks]]
+code = "003012.SZ"
+name = "东鹏控股"
+type = "type_materials"
+
+[[stocks]]
+code = "003017.SZ"
+name = "大洋生物"
+type = "type_materials"
+
+[[stocks]]
+code = "300019.SZ"
+name = "硅宝科技"
+type = "type_materials"
+
+[[stocks]]
+code = "300035.SZ"
+name = "中科电气"
+type = "type_materials"
+
+[[stocks]]
+code = "300109.SZ"
+name = "新开源"
+type = "type_materials"
+
+[[stocks]]
+code = "300160.SZ"
+name = "秀强股份"
+type = "type_materials"
+
+[[stocks]]
+code = "300196.SZ"
+name = "长海股份"
+type = "type_materials"
+
+[[stocks]]
+code = "300218.SZ"
+name = "安利股份"
+type = "type_materials"
+
+[[stocks]]
+code = "300230.SZ"
+name = "永利股份"
+type = "type_materials"
+
+[[stocks]]
+code = "300481.SZ"
+name = "濮阳惠成"
+type = "type_materials"
+
+[[stocks]]
+code = "300505.SZ"
+name = "川金诺"
+type = "type_materials"
+
+[[stocks]]
+code = "300641.SZ"
+name = "正丹股份"
+type = "type_materials"
+
+[[stocks]]
+code = "300699.SZ"
+name = "光威复材"
+type = "type_materials"
+
+[[stocks]]
+code = "300910.SZ"
+name = "瑞丰新材"
+type = "type_materials"
+
+[[stocks]]
+code = "300919.SZ"
+name = "中伟新材"
+type = "type_materials"
+
+[[stocks]]
+code = "300957.SZ"
+name = "贝泰妮"
+type = "type_materials"
+
+[[stocks]]
+code = "300993.SZ"
+name = "玉马科技"
+type = "type_materials"
+
+[[stocks]]
+code = "301019.SZ"
+name = "宁波色母"
+type = "type_materials"
+
+[[stocks]]
+code = "301035.SZ"
+name = "润丰股份"
+type = "type_materials"
+
+[[stocks]]
+code = "301149.SZ"
+name = "隆华新材"
+type = "type_materials"
+
+[[stocks]]
+code = "301196.SZ"
+name = "唯科科技"
+type = "type_materials"
+
+[[stocks]]
+code = "301219.SZ"
+name = "腾远钴业"
+type = "type_materials"
+
+[[stocks]]
+code = "301233.SZ"
+name = "盛帮股份"
+type = "type_materials"
+
+[[stocks]]
+code = "301238.SZ"
+name = "瑞泰新材"
+type = "type_materials"
+
+[[stocks]]
+code = "301283.SZ"
+name = "聚胶股份"
+type = "type_materials"
+
+[[stocks]]
+code = "301300.SZ"
+name = "远翔新材"
+type = "type_materials"
+
+[[stocks]]
+code = "301371.SZ"
+name = "敷尔佳"
+type = "type_materials"
+
+[[stocks]]
+code = "301429.SZ"
+name = "森泰股份"
+type = "type_materials"
+
+[[stocks]]
+code = "600019.SH"
+name = "宝钢股份"
+type = "type_materials"
+
+[[stocks]]
+code = "600096.SH"
+name = "云天化"
+type = "type_materials"
+
+[[stocks]]
+code = "600141.SH"
+name = "兴发集团"
+type = "type_materials"
+
+[[stocks]]
+code = "600143.SH"
+name = "金发科技"
+type = "type_materials"
+
+[[stocks]]
+code = "600160.SH"
+name = "巨化股份"
+type = "type_materials"
+
+[[stocks]]
+code = "600182.SH"
+name = "S佳通"
+type = "type_materials"
+
+[[stocks]]
+code = "600219.SH"
+name = "南山铝业"
+type = "type_materials"
+
+[[stocks]]
+code = "600273.SH"
+name = "嘉化能源"
+type = "type_materials"
+
+[[stocks]]
+code = "600282.SH"
+name = "南钢股份"
+type = "type_materials"
+
+[[stocks]]
+code = "600295.SH"
+name = "鄂尔多斯"
+type = "type_materials"
+
+[[stocks]]
+code = "600309.SH"
+name = "万华化学"
+type = "type_materials"
+
+[[stocks]]
+code = "600352.SH"
+name = "浙江龙盛"
+type = "type_materials"
+
+[[stocks]]
+code = "600361.SH"
+name = "创新新材"
+type = "type_materials"
+
+[[stocks]]
+code = "600362.SH"
+name = "江西铜业"
+type = "type_materials"
+
+[[stocks]]
+code = "600382.SH"
+name = "广东明珠"
+type = "type_materials"
+
+[[stocks]]
+code = "600392.SH"
+name = "盛和资源"
+type = "type_materials"
+
+[[stocks]]
+code = "600425.SH"
+name = "青松建化"
+type = "type_materials"
+
+[[stocks]]
+code = "600426.SH"
+name = "华鲁恒升"
+type = "type_materials"
+
+[[stocks]]
+code = "600458.SH"
+name = "时代新材"
+type = "type_materials"
+
+[[stocks]]
+code = "600459.SH"
+name = "贵研铂业"
+type = "type_materials"
+
+[[stocks]]
+code = "600469.SH"
+name = "风神股份"
+type = "type_materials"
+
+[[stocks]]
+code = "600489.SH"
+name = "中金黄金"
+type = "type_materials"
+
+[[stocks]]
+code = "600507.SH"
+name = "方大特钢"
+type = "type_materials"
+
+[[stocks]]
+code = "600531.SH"
+name = "豫光金铅"
+type = "type_materials"
+
+[[stocks]]
+code = "600549.SH"
+name = "厦门钨业"
+type = "type_materials"
+
+[[stocks]]
+code = "600585.SH"
+name = "海螺水泥"
+type = "type_materials"
+
+[[stocks]]
+code = "600618.SH"
+name = "氯碱化工"
+type = "type_materials"
+
+[[stocks]]
+code = "600724.SH"
+name = "宁波富达"
+type = "type_materials"
+
+[[stocks]]
+code = "600782.SH"
+name = "新钢股份"
+type = "type_materials"
+
+[[stocks]]
+code = "600801.SH"
+name = "华新建材"
+type = "type_materials"
+
+[[stocks]]
+code = "600989.SH"
+name = "宝丰能源"
+type = "type_materials"
+
+[[stocks]]
+code = "601058.SH"
+name = "赛轮轮胎"
+type = "type_materials"
+
+[[stocks]]
+code = "601065.SH"
+name = "江盐集团"
+type = "type_materials"
+
+[[stocks]]
+code = "601163.SH"
+name = "三角轮胎"
+type = "type_materials"
+
+[[stocks]]
+code = "601216.SH"
+name = "君正集团"
+type = "type_materials"
+
+[[stocks]]
+code = "601600.SH"
+name = "中国铝业"
+type = "type_materials"
+
+[[stocks]]
+code = "601636.SH"
+name = "旗滨集团"
+type = "type_materials"
+
+[[stocks]]
+code = "601686.SH"
+name = "友发集团"
+type = "type_materials"
+
+[[stocks]]
+code = "601702.SH"
+name = "华峰铝业"
+type = "type_materials"
+
+[[stocks]]
+code = "601899.SH"
+name = "紫金矿业"
+type = "type_materials"
+
+[[stocks]]
+code = "601958.SH"
+name = "金钼股份"
+type = "type_materials"
+
+[[stocks]]
+code = "601992.SH"
+name = "金隅集团"
+type = "type_materials"
+
+[[stocks]]
+code = "603055.SH"
+name = "台华新材"
+type = "type_materials"
+
+[[stocks]]
+code = "603062.SH"
+name = "麦加芯彩"
+type = "type_materials"
+
+[[stocks]]
+code = "603065.SH"
+name = "宿迁联盛"
+type = "type_materials"
+
+[[stocks]]
+code = "603132.SH"
+name = "金徽股份"
+type = "type_materials"
+
+[[stocks]]
+code = "603181.SH"
+name = "皇马科技"
+type = "type_materials"
+
+[[stocks]]
+code = "603192.SH"
+name = "汇得科技"
+type = "type_materials"
+
+[[stocks]]
+code = "603193.SH"
+name = "润本股份"
+type = "type_materials"
+
+[[stocks]]
+code = "603227.SH"
+name = "雪峰科技"
+type = "type_materials"
+
+[[stocks]]
+code = "603281.SH"
+name = "江瀚新材"
+type = "type_materials"
+
+[[stocks]]
+code = "603299.SH"
+name = "苏盐井神"
+type = "type_materials"
+
+[[stocks]]
+code = "603332.SH"
+name = "苏州龙杰"
+type = "type_materials"
+
+[[stocks]]
+code = "603351.SH"
+name = "威尔药业"
+type = "type_materials"
+
+[[stocks]]
+code = "603379.SH"
+name = "三美股份"
+type = "type_materials"
+
+[[stocks]]
+code = "603599.SH"
+name = "广信股份"
+type = "type_materials"
+
+[[stocks]]
+code = "603605.SH"
+name = "珀莱雅"
+type = "type_materials"
+
+[[stocks]]
+code = "603639.SH"
+name = "海利尔"
+type = "type_materials"
+
+[[stocks]]
+code = "603856.SH"
+name = "东宏股份"
+type = "type_materials"
+
+[[stocks]]
+code = "603867.SH"
+name = "新化股份"
+type = "type_materials"
+
+[[stocks]]
+code = "603948.SH"
+name = "建业股份"
+type = "type_materials"
+
+[[stocks]]
+code = "603970.SH"
+name = "中农立华"
+type = "type_materials"
+
+[[stocks]]
+code = "603993.SH"
+name = "洛阳钼业"
+type = "type_materials"
+
+[[stocks]]
+code = "603995.SH"
+name = "甬金股份"
+type = "type_materials"
+
+[[stocks]]
+code = "605020.SH"
+name = "永和股份"
+type = "type_materials"
+
+[[stocks]]
+code = "605183.SH"
+name = "确成股份"
+type = "type_materials"
+
+[[stocks]]
+code = "605589.SH"
+name = "圣泉集团"
+type = "type_materials"
+
+[[stocks]]
+code = "688190.SH"
+name = "云路股份"
+type = "type_materials"
+
+[[stocks]]
+code = "688267.SH"
+name = "中触媒"
+type = "type_materials"
+
+[[stocks]]
+code = "688550.SH"
+name = "瑞联新材"
+type = "type_materials"
+
+[[stocks]]
+code = "688571.SH"
+name = "杭华股份"
+type = "type_materials"
+
+[[stocks]]
+code = "920123.BJ"
+name = "芭薇股份"
+type = "type_materials"
+
+[[stocks]]
+code = "920261.BJ"
+name = "一诺威"
+type = "type_materials"
+
+[[stocks]]
+code = "920304.BJ"
+name = "迪尔化工"
+type = "type_materials"
+
+[[stocks]]
+code = "920519.BJ"
+name = "万德股份"
+type = "type_materials"
+
+[[stocks]]
+code = "920527.BJ"
+name = "夜光明"
+type = "type_materials"
+
+[[stocks]]
+code = "920675.BJ"
+name = "秉扬科技"
+type = "type_materials"
+
+[[stocks]]
+code = "920694.BJ"
+name = "中裕科技"
+type = "type_materials"
+
+[[stocks]]
+code = "920834.BJ"
+name = "三维装备"
+type = "type_materials"
+
+[[stocks]]
+code = "920866.BJ"
+name = "绿亨科技"
+type = "type_materials"
+
+[[stocks]]
+code = "920871.BJ"
+name = "派特尔"
+type = "type_materials"
+
+# 制造（257 只）
+[[stocks]]
+code = "000030.SZ"
+name = "富奥股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000157.SZ"
+name = "中联重科"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000338.SZ"
+name = "潍柴动力"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000404.SZ"
+name = "长虹华意"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000425.SZ"
+name = "徐工机械"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000528.SZ"
+name = "柳工"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000550.SZ"
+name = "江铃汽车"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000581.SZ"
+name = "威孚高科"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000680.SZ"
+name = "山推股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000700.SZ"
+name = "模塑科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000913.SZ"
+name = "钱江摩托"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000951.SZ"
+name = "中国重汽"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "000967.SZ"
+name = "盈峰环境"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "001256.SZ"
+name = "炜冈科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "001308.SZ"
+name = "康冠科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "001319.SZ"
+name = "铭科精技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "001332.SZ"
+name = "锡装股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002056.SZ"
+name = "横店东磁"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002085.SZ"
+name = "万丰奥威"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002101.SZ"
+name = "广东鸿图"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002111.SZ"
+name = "威海广泰"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002138.SZ"
+name = "顺络电子"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002158.SZ"
+name = "汉钟精机"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002204.SZ"
+name = "大连重工"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002249.SZ"
+name = "大洋电机"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002270.SZ"
+name = "华明装备"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002282.SZ"
+name = "博深股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002283.SZ"
+name = "天润工业"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002328.SZ"
+name = "新朋股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002335.SZ"
+name = "科华数据"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002340.SZ"
+name = "格林美"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002346.SZ"
+name = "柘中股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002367.SZ"
+name = "康力电梯"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002406.SZ"
+name = "远东传动"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002416.SZ"
+name = "爱施德"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002438.SZ"
+name = "江苏神通"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002441.SZ"
+name = "众业达"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002444.SZ"
+name = "巨星科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002448.SZ"
+name = "中原内配"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002454.SZ"
+name = "松芝股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002483.SZ"
+name = "润邦股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002518.SZ"
+name = "科士达"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002533.SZ"
+name = "金杯电工"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002546.SZ"
+name = "新联电子"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002595.SZ"
+name = "豪迈科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002623.SZ"
+name = "亚玛顿"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002658.SZ"
+name = "雪迪龙"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002690.SZ"
+name = "美亚光电"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002698.SZ"
+name = "博实股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002706.SZ"
+name = "良信股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002757.SZ"
+name = "南兴股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002774.SZ"
+name = "快意电梯"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002823.SZ"
+name = "凯中精密"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002833.SZ"
+name = "弘亚数控"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002841.SZ"
+name = "视源股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002871.SZ"
+name = "伟隆股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002879.SZ"
+name = "长缆科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002884.SZ"
+name = "凌霄泵业"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002906.SZ"
+name = "华阳集团"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002938.SZ"
+name = "鹏鼎控股"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002960.SZ"
+name = "青鸟智控"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002972.SZ"
+name = "科安达"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "002993.SZ"
+name = "奥海科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "003019.SZ"
+name = "宸展光电"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300099.SZ"
+name = "尤洛卡"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300105.SZ"
+name = "龙源技术"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300193.SZ"
+name = "佳士科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300228.SZ"
+name = "富瑞特装"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300259.SZ"
+name = "新天科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300274.SZ"
+name = "阳光电源"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300286.SZ"
+name = "安科瑞"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300296.SZ"
+name = "利亚德"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300303.SZ"
+name = "聚飞光电"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300306.SZ"
+name = "远方信息"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300349.SZ"
+name = "金卡智能"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300360.SZ"
+name = "炬华科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300415.SZ"
+name = "伊之密"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300433.SZ"
+name = "蓝思科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300435.SZ"
+name = "中泰股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300446.SZ"
+name = "航天智造"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300470.SZ"
+name = "中密控股"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300509.SZ"
+name = "新美星"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300514.SZ"
+name = "友讯达"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300515.SZ"
+name = "三德科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300625.SZ"
+name = "三雄极光"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300643.SZ"
+name = "万通智控"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300690.SZ"
+name = "双一科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300693.SZ"
+name = "盛弘股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300701.SZ"
+name = "森霸传感"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300724.SZ"
+name = "捷佳伟创"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300726.SZ"
+name = "宏达电子"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300735.SZ"
+name = "光弘科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300750.SZ"
+name = "宁德时代"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300771.SZ"
+name = "智莱科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300823.SZ"
+name = "建科智能"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300851.SZ"
+name = "交大思诺"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300861.SZ"
+name = "美畅股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300923.SZ"
+name = "研奥股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300932.SZ"
+name = "三友联众"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300971.SZ"
+name = "博亚精工"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "300978.SZ"
+name = "东箭科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301004.SZ"
+name = "嘉益股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301028.SZ"
+name = "鼎熔岩"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301029.SZ"
+name = "怡合达"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301056.SZ"
+name = "森赫股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301106.SZ"
+name = "骏成科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301128.SZ"
+name = "强瑞技术"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301138.SZ"
+name = "华研精机"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301151.SZ"
+name = "冠龙节能"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301158.SZ"
+name = "德石股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301181.SZ"
+name = "标榜股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301186.SZ"
+name = "超达装备"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301222.SZ"
+name = "浙江恒威"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301298.SZ"
+name = "东利机械"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301303.SZ"
+name = "真兰仪表"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301353.SZ"
+name = "普莱得"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301386.SZ"
+name = "未来电器"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301397.SZ"
+name = "溯联股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "301559.SZ"
+name = "中集环科"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600066.SH"
+name = "宇通客车"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600104.SH"
+name = "上汽集团"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600150.SH"
+name = "中国船舶"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600262.SH"
+name = "北方股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600268.SH"
+name = "国电南自"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600335.SH"
+name = "国机汽车"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600388.SH"
+name = "紫金龙净"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600406.SH"
+name = "国电南瑞"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600480.SH"
+name = "凌云股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600499.SH"
+name = "科达制造"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600517.SH"
+name = "国网英大"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600558.SH"
+name = "大西洋"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600563.SH"
+name = "法拉电子"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600582.SH"
+name = "天地科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600660.SH"
+name = "福耀玻璃"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600686.SH"
+name = "金龙汽车"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600741.SH"
+name = "华域汽车"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600742.SH"
+name = "富维股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600761.SH"
+name = "安徽合力"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600817.SH"
+name = "宇通重工"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600875.SH"
+name = "东方电气"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600894.SH"
+name = "广日股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "600933.SH"
+name = "爱柯迪"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601002.SH"
+name = "晋亿实业"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601126.SH"
+name = "四方股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601138.SH"
+name = "工业富联"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601222.SH"
+name = "林洋能源"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601231.SH"
+name = "环旭电子"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601311.SH"
+name = "骆驼股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601369.SH"
+name = "陕鼓动力"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601615.SH"
+name = "明阳智能"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601633.SH"
+name = "长城汽车"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601717.SH"
+name = "中创智领"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601766.SH"
+name = "中国中车"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601799.SH"
+name = "星宇股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601877.SH"
+name = "正泰电器"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "601956.SH"
+name = "东贝集团"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603006.SH"
+name = "联明股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603012.SH"
+name = "创力集团"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603013.SH"
+name = "亚普股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603025.SH"
+name = "大豪科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603036.SH"
+name = "如通股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603100.SH"
+name = "川仪股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603105.SH"
+name = "芯能科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603107.SH"
+name = "上海汽配"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603111.SH"
+name = "康尼机电"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603173.SH"
+name = "福斯达"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603187.SH"
+name = "海容冷链"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603190.SH"
+name = "亚通精工"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603195.SH"
+name = "公牛集团"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603197.SH"
+name = "保隆科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603201.SH"
+name = "常润股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603218.SH"
+name = "日月股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603239.SH"
+name = "浙江仙通"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603277.SH"
+name = "银都股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603279.SH"
+name = "景津装备"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603298.SH"
+name = "杭叉集团"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603312.SH"
+name = "西典新能"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603325.SH"
+name = "博隆技术"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603358.SH"
+name = "华达科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603380.SH"
+name = "易德龙"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603416.SH"
+name = "信捷电气"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603500.SH"
+name = "祥和实业"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603529.SH"
+name = "爱玛科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603556.SH"
+name = "海兴电力"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603586.SH"
+name = "金麒麟"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603611.SH"
+name = "诺力股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603680.SH"
+name = "今创集团"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603699.SH"
+name = "纽威股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603700.SH"
+name = "宁水集团"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603726.SH"
+name = "朗迪集团"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603730.SH"
+name = "岱美股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603766.SH"
+name = "隆鑫通用"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603788.SH"
+name = "宁波高发"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603806.SH"
+name = "福斯特"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603855.SH"
+name = "华荣股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603897.SH"
+name = "长城科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603949.SH"
+name = "雪龙集团"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "603966.SH"
+name = "法兰泰克"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "605001.SH"
+name = "威奥股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "605056.SH"
+name = "咸亨国际"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "605088.SH"
+name = "冠盛股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "605117.SH"
+name = "德业股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "605268.SH"
+name = "王力安防"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "605305.SH"
+name = "中际联合"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "605319.SH"
+name = "无锡振华"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688009.SH"
+name = "中国通号"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688015.SH"
+name = "交控科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688036.SH"
+name = "传音控股"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688093.SH"
+name = "世华科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688112.SH"
+name = "鼎阳科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688128.SH"
+name = "中国电研"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688155.SH"
+name = "先惠技术"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688187.SH"
+name = "时代电气"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688312.SH"
+name = "燕麦科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688332.SH"
+name = "中科蓝讯"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688349.SH"
+name = "三一重能"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688355.SH"
+name = "明志科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688425.SH"
+name = "铁建重工"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688486.SH"
+name = "龙迅股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688501.SH"
+name = "青达环保"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688516.SH"
+name = "奥特维"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688517.SH"
+name = "金冠电气"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688543.SH"
+name = "国科军工"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688558.SH"
+name = "国盛智科"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688569.SH"
+name = "铁科轨道"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688612.SH"
+name = "威迈斯"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688616.SH"
+name = "西力科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688633.SH"
+name = "星球石墨"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688697.SH"
+name = "纽威数控"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "688819.SH"
+name = "天能股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "689009.SH"
+name = "九号公司"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920058.BJ"
+name = "华洋赛车"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920110.BJ"
+name = "雷特科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920242.BJ"
+name = "建邦科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920260.BJ"
+name = "中寰股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920271.BJ"
+name = "邦德股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920346.BJ"
+name = "威贸电子"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920395.BJ"
+name = "朗鸿科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920455.BJ"
+name = "汇隆活塞"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920523.BJ"
+name = "德瑞锂电"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920541.BJ"
+name = "铁大科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920599.BJ"
+name = "同力股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920608.BJ"
+name = "丰安股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920651.BJ"
+name = "天罡股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920663.BJ"
+name = "明阳科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920679.BJ"
+name = "前进科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920682.BJ"
+name = "球冠电缆"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920689.BJ"
+name = "克莱特"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920690.BJ"
+name = "捷众科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920701.BJ"
+name = "豪声电子"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920779.BJ"
+name = "武汉蓝电"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920837.BJ"
+name = "华原股份"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920839.BJ"
+name = "万通液压"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920879.BJ"
+name = "基康技术"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920896.BJ"
+name = "旺成科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920950.BJ"
+name = "迅安科技"
+type = "type_manufacturing"
+
+[[stocks]]
+code = "920976.BJ"
+name = "视声智能"
+type = "type_manufacturing"
+
+# 科技与传媒（61 只）
+[[stocks]]
+code = "000156.SZ"
+name = "华数传媒"
+type = "type_tech"
+
+[[stocks]]
+code = "000719.SZ"
+name = "中原传媒"
+type = "type_tech"
+
+[[stocks]]
+code = "002027.SZ"
+name = "分众传媒"
+type = "type_tech"
+
+[[stocks]]
+code = "002127.SZ"
+name = "南极电商"
+type = "type_tech"
+
+[[stocks]]
+code = "002152.SZ"
+name = "广电运通"
+type = "type_tech"
+
+[[stocks]]
+code = "002236.SZ"
+name = "大华股份"
+type = "type_tech"
+
+[[stocks]]
+code = "002315.SZ"
+name = "焦点科技"
+type = "type_tech"
+
+[[stocks]]
+code = "002322.SZ"
+name = "理工能科"
+type = "type_tech"
+
+[[stocks]]
+code = "002376.SZ"
+name = "新北洋"
+type = "type_tech"
+
+[[stocks]]
+code = "002410.SZ"
+name = "广联达"
+type = "type_tech"
+
+[[stocks]]
+code = "002415.SZ"
+name = "海康威视"
+type = "type_tech"
+
+[[stocks]]
+code = "002555.SZ"
+name = "三七互娱"
+type = "type_tech"
+
+[[stocks]]
+code = "002558.SZ"
+name = "巨人网络"
+type = "type_tech"
+
+[[stocks]]
+code = "002605.SZ"
+name = "姚记科技"
+type = "type_tech"
+
+[[stocks]]
+code = "002624.SZ"
+name = "完美世界"
+type = "type_tech"
+
+[[stocks]]
+code = "002803.SZ"
+name = "吉宏股份"
+type = "type_tech"
+
+[[stocks]]
+code = "002835.SZ"
+name = "同为股份"
+type = "type_tech"
+
+[[stocks]]
+code = "002970.SZ"
+name = "锐明技术"
+type = "type_tech"
+
+[[stocks]]
+code = "300033.SZ"
+name = "同花顺"
+type = "type_tech"
+
+[[stocks]]
+code = "300130.SZ"
+name = "新国都"
+type = "type_tech"
+
+[[stocks]]
+code = "300532.SZ"
+name = "今天国际"
+type = "type_tech"
+
+[[stocks]]
+code = "300590.SZ"
+name = "移为通信"
+type = "type_tech"
+
+[[stocks]]
+code = "300627.SZ"
+name = "华测导航"
+type = "type_tech"
+
+[[stocks]]
+code = "300628.SZ"
+name = "亿联网络"
+type = "type_tech"
+
+[[stocks]]
+code = "300682.SZ"
+name = "朗新科技"
+type = "type_tech"
+
+[[stocks]]
+code = "300743.SZ"
+name = "天地数码"
+type = "type_tech"
+
+[[stocks]]
+code = "300770.SZ"
+name = "新媒股份"
+type = "type_tech"
+
+[[stocks]]
+code = "300773.SZ"
+name = "拉卡拉"
+type = "type_tech"
+
+[[stocks]]
+code = "301162.SZ"
+name = "国能日新"
+type = "type_tech"
+
+[[stocks]]
+code = "301195.SZ"
+name = "北路智控"
+type = "type_tech"
+
+[[stocks]]
+code = "301262.SZ"
+name = "海看股份"
+type = "type_tech"
+
+[[stocks]]
+code = "301299.SZ"
+name = "卓创资讯"
+type = "type_tech"
+
+[[stocks]]
+code = "301339.SZ"
+name = "苏交数智"
+type = "type_tech"
+
+[[stocks]]
+code = "600373.SH"
+name = "中文传媒"
+type = "type_tech"
+
+[[stocks]]
+code = "600551.SH"
+name = "时代出版"
+type = "type_tech"
+
+[[stocks]]
+code = "600633.SH"
+name = "浙数文化"
+type = "type_tech"
+
+[[stocks]]
+code = "600637.SH"
+name = "东方明珠"
+type = "type_tech"
+
+[[stocks]]
+code = "600757.SH"
+name = "长江传媒"
+type = "type_tech"
+
+[[stocks]]
+code = "600941.SH"
+name = "中国移动"
+type = "type_tech"
+
+[[stocks]]
+code = "601019.SH"
+name = "山东出版"
+type = "type_tech"
+
+[[stocks]]
+code = "601098.SH"
+name = "中南传媒"
+type = "type_tech"
+
+[[stocks]]
+code = "601728.SH"
+name = "中国电信"
+type = "type_tech"
+
+[[stocks]]
+code = "601801.SH"
+name = "皖新传媒"
+type = "type_tech"
+
+[[stocks]]
+code = "601811.SH"
+name = "新华文轩"
+type = "type_tech"
+
+[[stocks]]
+code = "601900.SH"
+name = "南方传媒"
+type = "type_tech"
+
+[[stocks]]
+code = "601921.SH"
+name = "浙版传媒"
+type = "type_tech"
+
+[[stocks]]
+code = "601928.SH"
+name = "凤凰传媒"
+type = "type_tech"
+
+[[stocks]]
+code = "601949.SH"
+name = "中国出版"
+type = "type_tech"
+
+[[stocks]]
+code = "603096.SH"
+name = "新经典"
+type = "type_tech"
+
+[[stocks]]
+code = "603383.SH"
+name = "顶点软件"
+type = "type_tech"
+
+[[stocks]]
+code = "603444.SH"
+name = "吉比特"
+type = "type_tech"
+
+[[stocks]]
+code = "603508.SH"
+name = "思维列控"
+type = "type_tech"
+
+[[stocks]]
+code = "603927.SH"
+name = "中科软"
+type = "type_tech"
+
+[[stocks]]
+code = "605098.SH"
+name = "行动教育"
+type = "type_tech"
+
+[[stocks]]
+code = "605168.SH"
+name = "三人行"
+type = "type_tech"
+
+[[stocks]]
+code = "688188.SH"
+name = "柏楚电子"
+type = "type_tech"
+
+[[stocks]]
+code = "688208.SH"
+name = "道通科技"
+type = "type_tech"
+
+[[stocks]]
+code = "688588.SH"
+name = "凌志软件"
+type = "type_tech"
+
+[[stocks]]
+code = "688657.SH"
+name = "浩辰软件"
+type = "type_tech"
+
+[[stocks]]
+code = "920227.BJ"
+name = "美登科技"
+type = "type_tech"
+
+[[stocks]]
+code = "920425.BJ"
+name = "乐创技术"
+type = "type_tech"
+
+# 交通运输（58 只）
+[[stocks]]
+code = "000088.SZ"
+name = "盐田港"
+type = "type_transport"
+
+[[stocks]]
+code = "000089.SZ"
+name = "深圳机场"
+type = "type_transport"
+
+[[stocks]]
+code = "000429.SZ"
+name = "粤高速A"
+type = "type_transport"
+
+[[stocks]]
+code = "000755.SZ"
+name = "山西高速"
+type = "type_transport"
+
+[[stocks]]
+code = "000828.SZ"
+name = "东莞控股"
+type = "type_transport"
+
+[[stocks]]
+code = "000905.SZ"
+name = "厦门港务"
+type = "type_transport"
+
+[[stocks]]
+code = "000906.SZ"
+name = "浙商中拓"
+type = "type_transport"
+
+[[stocks]]
+code = "001872.SZ"
+name = "招商港口"
+type = "type_transport"
+
+[[stocks]]
+code = "001965.SZ"
+name = "招商公路"
+type = "type_transport"
+
+[[stocks]]
+code = "002120.SZ"
+name = "韵达股份"
+type = "type_transport"
+
+[[stocks]]
+code = "002352.SZ"
+name = "顺丰控股"
+type = "type_transport"
+
+[[stocks]]
+code = "300873.SZ"
+name = "海晨股份"
+type = "type_transport"
+
+[[stocks]]
+code = "600004.SH"
+name = "白云机场"
+type = "type_transport"
+
+[[stocks]]
+code = "600009.SH"
+name = "上海机场"
+type = "type_transport"
+
+[[stocks]]
+code = "600012.SH"
+name = "皖通高速"
+type = "type_transport"
+
+[[stocks]]
+code = "600017.SH"
+name = "日照港"
+type = "type_transport"
+
+[[stocks]]
+code = "600018.SH"
+name = "上港集团"
+type = "type_transport"
+
+[[stocks]]
+code = "600020.SH"
+name = "中原高速"
+type = "type_transport"
+
+[[stocks]]
+code = "600026.SH"
+name = "中远海能"
+type = "type_transport"
+
+[[stocks]]
+code = "600033.SH"
+name = "福建高速"
+type = "type_transport"
+
+[[stocks]]
+code = "600035.SH"
+name = "楚天高速"
+type = "type_transport"
+
+[[stocks]]
+code = "600057.SH"
+name = "厦门象屿"
+type = "type_transport"
+
+[[stocks]]
+code = "600125.SH"
+name = "铁龙物流"
+type = "type_transport"
+
+[[stocks]]
+code = "600153.SH"
+name = "建发股份"
+type = "type_transport"
+
+[[stocks]]
+code = "600269.SH"
+name = "赣粤高速"
+type = "type_transport"
+
+[[stocks]]
+code = "600350.SH"
+name = "山东高速"
+type = "type_transport"
+
+[[stocks]]
+code = "600368.SH"
+name = "五洲交通"
+type = "type_transport"
+
+[[stocks]]
+code = "600377.SH"
+name = "宁沪高速"
+type = "type_transport"
+
+[[stocks]]
+code = "600428.SH"
+name = "中远海特"
+type = "type_transport"
+
+[[stocks]]
+code = "600548.SH"
+name = "深高速"
+type = "type_transport"
+
+[[stocks]]
+code = "600704.SH"
+name = "物产中大"
+type = "type_transport"
+
+[[stocks]]
+code = "600717.SH"
+name = "天津港"
+type = "type_transport"
+
+[[stocks]]
+code = "600787.SH"
+name = "中储股份"
+type = "type_transport"
+
+[[stocks]]
+code = "600897.SH"
+name = "厦门空港"
+type = "type_transport"
+
+[[stocks]]
+code = "601000.SH"
+name = "唐山港"
+type = "type_transport"
+
+[[stocks]]
+code = "601006.SH"
+name = "大秦铁路"
+type = "type_transport"
+
+[[stocks]]
+code = "601008.SH"
+name = "连云港"
+type = "type_transport"
+
+[[stocks]]
+code = "601018.SH"
+name = "宁波港"
+type = "type_transport"
+
+[[stocks]]
+code = "601083.SH"
+name = "锦江航运"
+type = "type_transport"
+
+[[stocks]]
+code = "601107.SH"
+name = "四川成渝"
+type = "type_transport"
+
+[[stocks]]
+code = "601188.SH"
+name = "龙江交通"
+type = "type_transport"
+
+[[stocks]]
+code = "601298.SH"
+name = "青岛港"
+type = "type_transport"
+
+[[stocks]]
+code = "601326.SH"
+name = "秦港股份"
+type = "type_transport"
+
+[[stocks]]
+code = "601333.SH"
+name = "广深铁路"
+type = "type_transport"
+
+[[stocks]]
+code = "601518.SH"
+name = "吉林高速"
+type = "type_transport"
+
+[[stocks]]
+code = "601598.SH"
+name = "中国外运"
+type = "type_transport"
+
+[[stocks]]
+code = "601816.SH"
+name = "京沪高铁"
+type = "type_transport"
+
+[[stocks]]
+code = "601872.SH"
+name = "招商轮船"
+type = "type_transport"
+
+[[stocks]]
+code = "601880.SH"
+name = "辽港股份"
+type = "type_transport"
+
+[[stocks]]
+code = "601919.SH"
+name = "中远海控"
+type = "type_transport"
+
+[[stocks]]
+code = "603128.SH"
+name = "华贸物流"
+type = "type_transport"
+
+[[stocks]]
+code = "603167.SH"
+name = "渤海轮渡"
+type = "type_transport"
+
+[[stocks]]
+code = "603569.SH"
+name = "长久物流"
+type = "type_transport"
+
+[[stocks]]
+code = "603648.SH"
+name = "畅联股份"
+type = "type_transport"
+
+[[stocks]]
+code = "603836.SH"
+name = "海程邦达"
+type = "type_transport"
+
+[[stocks]]
+code = "603871.SH"
+name = "嘉友国际"
+type = "type_transport"
+
+[[stocks]]
+code = "603967.SH"
+name = "中创物流"
+type = "type_transport"
+
+[[stocks]]
+code = "605050.SH"
+name = "福然德"
+type = "type_transport"
+
+# 地产与建筑（34 只）
+[[stocks]]
+code = "000498.SZ"
+name = "山东路桥"
+type = "type_realestate"
+
+[[stocks]]
+code = "000928.SZ"
+name = "中钢国际"
+type = "type_realestate"
+
+[[stocks]]
+code = "001914.SZ"
+name = "招商积余"
+type = "type_realestate"
+
+[[stocks]]
+code = "002060.SZ"
+name = "广东建工"
+type = "type_realestate"
+
+[[stocks]]
+code = "002061.SZ"
+name = "浙江交科"
+type = "type_realestate"
+
+[[stocks]]
+code = "002081.SZ"
+name = "金螳螂"
+type = "type_realestate"
+
+[[stocks]]
+code = "002116.SZ"
+name = "中国海诚"
+type = "type_realestate"
+
+[[stocks]]
+code = "002140.SZ"
+name = "东华科技"
+type = "type_realestate"
+
+[[stocks]]
+code = "002375.SZ"
+name = "亚厦股份"
+type = "type_realestate"
+
+[[stocks]]
+code = "002887.SZ"
+name = "绿茵生态"
+type = "type_realestate"
+
+[[stocks]]
+code = "002941.SZ"
+name = "新疆交建"
+type = "type_realestate"
+
+[[stocks]]
+code = "002968.SZ"
+name = "新大正"
+type = "type_realestate"
+
+[[stocks]]
+code = "301365.SZ"
+name = "矩阵股份"
+type = "type_realestate"
+
+[[stocks]]
+code = "600007.SH"
+name = "中国国贸"
+type = "type_realestate"
+
+[[stocks]]
+code = "600039.SH"
+name = "四川路桥"
+type = "type_realestate"
+
+[[stocks]]
+code = "600064.SH"
+name = "南京高科"
+type = "type_realestate"
+
+[[stocks]]
+code = "600496.SH"
+name = "精工钢构"
+type = "type_realestate"
+
+[[stocks]]
+code = "600502.SH"
+name = "安徽建工"
+type = "type_realestate"
+
+[[stocks]]
+code = "600639.SH"
+name = "浦东金桥"
+type = "type_realestate"
+
+[[stocks]]
+code = "600663.SH"
+name = "陆家嘴"
+type = "type_realestate"
+
+[[stocks]]
+code = "600720.SH"
+name = "中交设计"
+type = "type_realestate"
+
+[[stocks]]
+code = "600820.SH"
+name = "隧道股份"
+type = "type_realestate"
+
+[[stocks]]
+code = "600848.SH"
+name = "上海临港"
+type = "type_realestate"
+
+[[stocks]]
+code = "600970.SH"
+name = "中材国际"
+type = "type_realestate"
+
+[[stocks]]
+code = "601117.SH"
+name = "中国化学"
+type = "type_realestate"
+
+[[stocks]]
+code = "601186.SH"
+name = "中国铁建"
+type = "type_realestate"
+
+[[stocks]]
+code = "601390.SH"
+name = "中国中铁"
+type = "type_realestate"
+
+[[stocks]]
+code = "601512.SH"
+name = "中新集团"
+type = "type_realestate"
+
+[[stocks]]
+code = "601668.SH"
+name = "中国建筑"
+type = "type_realestate"
+
+[[stocks]]
+code = "601669.SH"
+name = "中国电建"
+type = "type_realestate"
+
+[[stocks]]
+code = "601800.SH"
+name = "中国交建"
+type = "type_realestate"
+
+[[stocks]]
+code = "601886.SH"
+name = "江河集团"
+type = "type_realestate"
+
+[[stocks]]
+code = "603017.SH"
+name = "中衡设计"
+type = "type_realestate"
+
+[[stocks]]
+code = "603929.SH"
+name = "亚翔集成"
+type = "type_realestate"

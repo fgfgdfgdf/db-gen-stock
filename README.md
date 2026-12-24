@@ -29,7 +29,7 @@
 
 ## 简介
 
-`db-gen-stock` 是一套轻量的 A 股分红数据处理工具：读取 `config.toml` 中的股票清单，从东方财富公开接口抓取历史分红方案（每 10 股派现、送股、转增、登记日、除权除息日、分配进度等），规范化后写入 SQLite。产物按数据类型拆分为清单库 `list.db` 和类型分库（如 `type_cash.db`），业务服务可以直接拷贝数据库文件按需查询，无需额外部署数据库服务。
+`db-gen-stock` 是一套轻量的 A 股分红数据处理工具：读取 `config.toml` 中的股票清单，从东方财富公开接口抓取历史分红方案（每 10 股派现、送股、转增、登记日、除权除息日、分配进度等），规范化后写入 SQLite。产物按数据类型拆分为清单库 `list.db` 和类型分库（如 `type_energy.db`），业务服务可以直接拷贝数据库文件按需查询，无需额外部署数据库服务。
 
 整个工具只使用 Python 标准库，无需安装任何第三方依赖。
 
@@ -90,7 +90,7 @@ done: fetched=5 skipped=0 failed=0 inserted=91 updated=0 unchanged=0
 [[stocks]]
 code = "600938.SH"   # 证券代码，格式 <代码>.<交易所>，如 600938.SH
 name = "中国海油"     # 证券简称
-type = "type_cash"   # 数据类型，决定写入哪个分库；仅允许 [a-z0-9_]
+type = "type_energy" # 数据类型，决定写入哪个分库；仅允许 [a-z0-9_]
 ```
 
 配置校验规则（任一不满足将直接报错退出）：
@@ -100,15 +100,23 @@ type = "type_cash"   # 数据类型，决定写入哪个分库；仅允许 [a-z0
 - `code` 不能重复
 - `type` 只允许小写字母、数字和下划线（用于拼接文件名，防止路径注入）
 
-仓库自带的示例配置包含 5 只 A 股：
+仓库自带的 `config.toml` 收录 **1120 只** 满足以下条件的 A 股（截至 2026-12-24）：
 
-| 代码 | 名称 | 类型 |
+- 近 12 个月已实施现金分红合计 ÷ 最新收盘价 > 2%；
+- 2023、2024、2025 连续三个完整年度均有实施现金分红；
+- 按东方财富行业一级分类归并为 9 个类型库，不做更细拆分。
+
+| 类型 | 分组 | 数量 |
 |---|---|---|
-| `600938.SH` | 中国海油 | `type_cash` |
-| `600941.SH` | 中国移动 | `type_cash` |
-| `601088.SH` | 中国神华 | `type_cash` |
-| `600900.SH` | 长江电力 | `type_cash` |
-| `600036.SH` | 招商银行 | `type_cash` |
+| `type_finance` | 金融 | 75 |
+| `type_healthcare` | 医药生物 | 126 |
+| `type_consumer` | 消费 | 240 |
+| `type_energy` | 能源与公用事业 | 99 |
+| `type_materials` | 材料 | 170 |
+| `type_manufacturing` | 制造 | 257 |
+| `type_tech` | 科技与传媒 | 61 |
+| `type_transport` | 交通运输 | 58 |
+| `type_realestate` | 地产与建筑 | 34 |
 
 ## 命令行
 
@@ -135,7 +143,7 @@ db-gen-ticket update [--config PATH] [--output-dir DIR] [--force]
 ```text
 db/
 ├── list.db          # 清单库：股票列表、类型库引用
-└── type_cash.db     # 类型分库：分红明细、抓取记录
+└── type_energy.db   # 类型分库示例：分红明细、抓取记录
 ```
 
 ### `list.db`
@@ -145,7 +153,7 @@ CREATE TABLE stock_list (
   code       TEXT PRIMARY KEY,
   name       TEXT NOT NULL,
   type       TEXT NOT NULL,
-  db_file    TEXT NOT NULL,   -- 所属类型库文件名，如 type_cash.db
+  db_file    TEXT NOT NULL,   -- 所属类型库文件名，如 type_energy.db
   updated_at TEXT NOT NULL    -- UTC 时间，如 2026-12-23T09:28:27Z
 );
 
@@ -155,7 +163,7 @@ CREATE TABLE kv (
 );
 ```
 
-### `type_<type>.db`（如 `type_cash.db`）
+### `type_<type>.db`（如 `type_energy.db`）
 
 ```sql
 CREATE TABLE dividend (
@@ -257,7 +265,7 @@ rows = conn.execute(
 也可以直接通过 `kv` 表读取类型库引用：
 
 ```sql
-SELECT value FROM kv WHERE key = 'dividend_ref:type_cash';
+SELECT value FROM kv WHERE key = 'dividend_ref:type_energy';
 ```
 
 ## 项目结构
