@@ -1,0 +1,24 @@
+[[stocks]]
+code = "600938.SH"
+name = "中国海油"
+type = "type_cash"
+
+[[stocks]]
+code = "600941.SH"
+name = "中国移动"
+type = "type_cash"
+
+[[stocks]]
+code = "601088.SH"
+name = "中国神华"
+type = "type_cash"
+
+[[stocks]]
+code = "600900.SH"
+name = "长江电力"
+type = "type_cash"
+
+[[stocks]]
+code = "600036.SH"
+name = "招商银行"
+type = "type_cash"

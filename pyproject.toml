@@ -1,0 +1,17 @@
+[project]
+name = "db-gen-ticket"
+version = "0.1.0"
+description = "抓取 A 股历史分红数据并生成 SQLite 数据库"
+readme = "README.md"
+authors = [
+    { name = "carry", email = "1007294148@qq.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+db-gen-ticket = "db_gen_ticket:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
