@@ -19,3 +19,6 @@ venv/
 
 # 生成的数据库文件
 db/
+
+# 本地 IDE 数据
+.openidea/
