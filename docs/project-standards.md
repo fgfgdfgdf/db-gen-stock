@@ -71,6 +71,7 @@ SQLite 外键无法跨文件生效，类型库与清单库的关联统一通过 
 6. **失败隔离**：抓取异常、解析异常均不得导致整批中止；异常信息输出到 stderr，包含股票代码与原因。
 7. **事务**：每只股票写入完成后提交，避免长事务锁库。
 8. **统计口径**：最终输出必须包含 `fetched/skipped/failed/inserted/updated/unchanged` 六项，且与退出码一致（`failed > 0` 时退出码为 1）。
+9. **每日增量扫描**：`--incremental` 先按 `NOTICE_DATE >= since` 查询公告涉及的 `SECUCODE`，仅刷新同时命中 `config.toml` 的股票；默认起始日期为上次成功检查日期（`list.db.kv` 的 `incremental_last_check`）往前 1 天，首次为昨天，可用 `--since YYYY-MM-DD` 覆盖；扫描或任意股票抓取失败时不得推进游标。`--incremental` 与 `--force` 互斥。
 
 ## 6. 编码规范
 
@@ -91,6 +92,7 @@ SQLite 外键无法跨文件生效，类型库与清单库的关联统一通过 
 4. **跳过逻辑验证**：不加 `--force` 时全部输出 `skip`；加 `--force` 时重新抓取并输出 `unchanged`。
 5. **失败路径验证**：配置中放入不存在的股票代码，确认记录 `FAILED`、其余股票继续处理、退出码为 1，且该股票未写入 `fetch_log`。
 6. **配置校验验证**：重复 `code`、空字段、非法 `type`（如含 `/`、`..`）均能立即报错退出。
+7. **增量更新验证**：在隔离目录执行 `update --incremental --since <日期>`，确认仅抓取命中配置的公告股票、输出 `announced` / `configured`、成功后 `incremental_last_check` 更新；模拟扫描失败时退出码为 1 且游标保持不变。
 
 新增功能必须补充对应验收步骤；条件允许时优先将上述检查沉淀为可重复运行的测试脚本。
 
@@ -120,6 +122,6 @@ docs(readme): 补充输出库结构与字段映射
 
 ## 9. 待办与已知偏差
 
-- 设计文档中的 30 天自动刷新尚未实现：`store.REFRESH_DAYS = 30` 已定义但 `has_data` 未做时间判断，当前等价于「成功抓取后永久跳过，除非 `--force`」。实现时需同步更新 README 的增量规则与验收步骤。
+- 设计文档中的 30 天自动刷新尚未实现：`store.REFRESH_DAYS = 30` 已定义但 `has_data` 未做时间判断，普通模式等价于「成功抓取后永久跳过，除非 `--force`」；每日更新使用 `--incremental`（按公告日期增量扫描，见第 5 节第 9 条）。
 - 自动化测试尚未建立，建议后续为 `load_config`、规范化逻辑、`upsert_dividends` 补充基于临时库的单元测试。
 - 仓库已通过 `.gitignore` 忽略 `.venv/`、`.openidea/`、`__pycache__/` 与 SQLite 临时文件；`db/*.db` 生成产物纳入版本管理，每次重新生成后需确认变更并一并提交。

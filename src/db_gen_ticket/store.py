@@ -52,6 +52,20 @@ def ensure_type(conn):
     conn.commit()
 
 
+def get_kv(conn, key):
+    """Return the kv value for key, or None when absent."""
+    row = conn.execute("SELECT value FROM kv WHERE key=?", (key,)).fetchone()
+    return row[0] if row else None
+
+
+def set_kv(conn, key, value):
+    conn.execute(
+        "INSERT INTO kv (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+        (key, value),
+    )
+    conn.commit()
+
+
 def has_data(conn, code):
     """True when this code already has a successful fetch recorded and rows in dividend."""
     logged = conn.execute("SELECT 1 FROM fetch_log WHERE code=?", (code,)).fetchone()

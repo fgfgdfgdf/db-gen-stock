@@ -107,22 +107,45 @@ type = "type_energy" # 数据类型，决定写入哪个分库；仅允许 [a-z0
 ## 命令行
 
 ```text
-db-gen-ticket update [--config PATH] [--output-dir DIR] [--force]
+db-gen-ticket update [--config PATH] [--output-dir DIR] [--force | --incremental [--since YYYY-MM-DD]]
 ```
 
 | 参数 | 默认值 | 说明 |
 |---|---|---|
 | `--config` | `config.toml` | 股票清单配置文件路径 |
 | `--output-dir` | `db` | 数据库输出目录，不存在时自动创建 |
-| `--force` | 关闭 | 忽略已有数据，强制重新抓取并更新 |
+| `--force` | 关闭 | 忽略已有数据，强制重新抓取并更新全部股票 |
+| `--incremental` | 关闭 | 只刷新自上次检查以来有新分红公告的股票 |
+| `--since YYYY-MM-DD` | 上次检查日期往前 1 天 | 配合 `--incremental` 指定公告起始日期 |
+
+`--force` 与 `--incremental` 互斥；`--since` 必须与 `--incremental` 同时使用。
 
 退出码：
 
 | 退出码 | 含义 |
 |---|---|
 | `0` | 全部股票处理成功 |
-| `1` | 至少一只股票抓取失败（其余股票已正常处理） |
+| `1` | 公告扫描或至少一只股票抓取失败（其余股票已正常处理） |
 | `2` | 命令行参数错误 |
+
+### 每日增量检查
+
+每天执行一次以下命令，只查询并更新有新增公告的股票：
+
+```bash
+uv run db-gen-ticket update --incremental
+
+# 指定起始日期补查历史区间
+uv run db-gen-ticket update --incremental --since 2026-12-01
+```
+
+执行逻辑：
+
+1. 按 `NOTICE_DATE >= 起始日期` 分页查询东方财富分红公告，汇总涉及的 `SECUCODE`。
+2. 只保留 `config.toml` 中配置的股票并逐只重新抓取，通过 upsert 写入新增或变化的记录。
+3. 没有新增公告时通常只需 1～2 次接口请求；输出 `announced`（公告涉及股票数）和 `configured`（命中配置的股票数）。
+4. 扫描与抓取全部成功后，将当天日期（UTC+8）写入 `list.db.kv` 的 `incremental_last_check`，下次默认从该日期往前 1 天重叠扫描；首次未指定 `--since` 时从昨天开始。
+5. 扫描或抓取失败时不推进游标，下次运行自动重试。
 
 ## 输出数据库
 
@@ -144,8 +167,8 @@ CREATE TABLE stock_list (
 );
 
 CREATE TABLE kv (
-  key   TEXT PRIMARY KEY,     -- dividend_ref:<type>
-  value TEXT NOT NULL         -- 类型库文件名
+  key   TEXT PRIMARY KEY,     -- dividend_ref:<type> 或 incremental_last_check
+  value TEXT NOT NULL         -- 类型库文件名 或 最近一次增量检查日期
 );
 ```
 
@@ -204,7 +227,7 @@ db-gen-stock/
 
 - 仅支持 A 股市场（`.SH` / `.SZ` 等），港股 `.HK` 在设计上预留但尚未实现。
 - `pay_date`（派息日）数据源未提供，当前恒为 `NULL`。
-- `store.REFRESH_DAYS = 30` 尚未生效：已成功抓取的股票在未加 `--force` 时会持续跳过，不会按 30 天自动刷新。
+- `store.REFRESH_DAYS = 30` 尚未生效：普通 `update` 模式下已成功抓取的股票仍会一直跳过；每日更新请使用 `--incremental`。
 - 目前没有自动化测试套件。
 
 ## 许可证

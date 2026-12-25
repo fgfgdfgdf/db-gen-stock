@@ -11,6 +11,7 @@ COLUMNS = (
     "PRETAX_BONUS_RMB,BONUS_RATIO,IT_RATIO,ASSIGN_PROGRESS,NOTICE_DATE"
 )
 PAGE_SIZE = 50
+RECENT_PAGE_SIZE = 500
 
 
 class FetchError(RuntimeError):
@@ -47,6 +48,46 @@ def _fetch_page(sec_code, page):
             last_err = err
             time.sleep(1)
     raise FetchError(f"fetch {sec_code} page {page} failed: {last_err}")
+
+
+def _fetch_recent_page(since, page):
+    params = {
+        "reportName": "RPT_SHAREBONUS_DET",
+        "columns": "SECUCODE",
+        "filter": f"(NOTICE_DATE>='{since}')",
+        "pageNumber": page,
+        "pageSize": RECENT_PAGE_SIZE,
+        "sortColumns": "NOTICE_DATE",
+        "sortTypes": "-1",
+    }
+    last_err = None
+    for attempt in range(3):
+        try:
+            body = _get(params)
+            if body.get("success") is False:
+                raise RuntimeError(body.get("message") or "eastmoney api error")
+            result = body.get("result") or {}
+            return result.get("data") or [], int(result.get("pages") or 0)
+        except Exception as err:
+            last_err = err
+            time.sleep(1)
+    raise FetchError(f"query notices since {since} page {page} failed: {last_err}")
+
+
+def fetch_recent_codes(since):
+    """Return SECUCODEs with dividend notices dated on/after since (YYYY-MM-DD)."""
+    codes = set()
+    page = 1
+    while True:
+        data, pages = _fetch_recent_page(since, page)
+        for r in data:
+            code = r.get("SECUCODE")
+            if code:
+                codes.add(code)
+        if page >= pages:
+            break
+        page += 1
+    return codes
 
 
 def _date(value):
