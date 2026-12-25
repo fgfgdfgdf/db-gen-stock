@@ -11,21 +11,7 @@
 
 </div>
 
-## 目录
-
-- [简介](#简介)
-- [特性](#特性)
-- [快速开始](#快速开始)
-- [配置](#配置)
-- [命令行](#命令行)
-- [输出数据库](#输出数据库)
-- [数据来源与字段映射](#数据来源与字段映射)
-- [增量更新机制](#增量更新机制)
-- [在业务代码中使用](#在业务代码中使用)
-- [项目结构](#项目结构)
-- [开发与规范](#开发与规范)
-- [已知限制](#已知限制)
-- [许可证](#许可证)
+> 本项目为 [stock-rb-tree](https://github.com/fgfgdfgdf/stock-rb-tree) 仓库提供数据来源，生成的分红 SQLite 数据库可直接供其使用。
 
 ## 简介
 
@@ -80,7 +66,7 @@ fetch  600941.SH: 10 rows (+10 ~0 =0)
 done: fetched=5 skipped=0 failed=0 inserted=91 updated=0 unchanged=0
 ```
 
-`db/` 下已包含本次生成的数据库文件并纳入版本管理；也可随时运行 `update` 重新生成或更新，SQLite 临时文件已在 `.gitignore` 中忽略。
+`db/` 下已包含生成的数据库文件并纳入版本管理；也可随时运行 `update` 重新生成或更新，SQLite 临时文件已在 `.gitignore` 中忽略。
 
 ## 配置
 
@@ -192,82 +178,6 @@ CREATE TABLE fetch_log (             -- 程序内部增量状态，不保证稳�
 
 `dividend` 是对外稳定的数据接口；`fetch_log` 仅用于记录抓取成功状态与判断是否跳过。
 
-## 数据来源与字段映射
-
-数据来自东方财富公开接口 `RPT_SHAREBONUS_DET`（`datacenter-web.eastmoney.com/api/data/v1/get`），按 `SECURITY_CODE` 查询，每页 50 条，按 `REPORT_DATE` 倒序分页取全。
-
-| 表字段 | 接口字段 | 说明 |
-|---|---|---|
-| `code` | `SECUCODE` | 如 `600938.SH` |
-| `report_date` | `REPORT_DATE` | 取日期部分 |
-| `plan_no` | — | 同一 `(code, report_date)` 按 `NOTICE_DATE` 升序编号 `1..n` |
-| `ex_date` | `EX_DIVIDEND_DATE` | 取日期部分 |
-| `record_date` | `EQUITY_RECORD_DATE` | 取日期部分 |
-| `pay_date` | — | 接口无此字段，留空 |
-| `cash_per_10` | `PRETAX_BONUS_RMB` | 每 10 股税前派现 |
-| `bonus_per_10` | `BONUS_RATIO` | 每 10 股送股 |
-| `transfer_per_10` | `IT_RATIO` | 每 10 股转增 |
-| `status` | `ASSIGN_PROGRESS` | 实施分配 / 预案等 |
-| `source` | 固定 `eastmoney` | |
-| `fetched_at` | 本地抓取时间 | UTC ISO8601 |
-
-约定：日期统一为 `YYYY-MM-DD`；数值空值存 `NULL`；时间戳统一为 UTC ISO8601（`Z` 结尾）。
-
-## 增量更新机制
-
-```mermaid
-flowchart LR
-    A[config.toml] --> B[校验配置并按 type 分组]
-    B --> C{已有成功抓取记录<br/>且未指定 --force?}
-    C -- 是 --> D[跳过该股票]
-    C -- 否 --> E[东方财富接口分页抓取]
-    E --> F[字段规范化]
-    F --> G[按主键 upsert 到 type 库]
-    G --> H[写入 fetch_log]
-    D --> I[更新 list.db 清单]
-    H --> I
-    I --> J[输出统计并返回退出码]
-```
-
-1. 读取并校验配置，按 `type` 分组，打开或创建对应的 `<type>.db`，并确保 `list.db` 结构存在。
-2. 对每只股票：若未加 `--force`，且 `fetch_log` 中有成功记录、`dividend` 中已有数据，则跳过。
-3. 否则分页请求接口，每页最多尝试 3 次、每次间隔 1 秒；仍失败则输出 `FAILED` 并继续处理下一只。
-4. 规范化数据后按 `(code, report_date, plan_no)` upsert：新增计入 `inserted`，字段有变化计入 `updated` 并刷新 `fetched_at`，无变化计入 `unchanged` 且不改动时间戳。
-5. 抓取成功才写入 `fetch_log`；失败不写入，因此下次运行会自动重试。
-6. 处理完成后 upsert `list.db.stock_list` 和 `kv`（`dividend_ref:<type>`）。
-7. 输出汇总统计；存在失败时退出码为 `1`。
-
-## 在业务代码中使用
-
-通过清单库定位类型库，再查询分红明细：
-
-```python
-import sqlite3
-
-list_conn = sqlite3.connect("db/list.db")
-row = list_conn.execute(
-    "SELECT name, db_file FROM stock_list WHERE code = ?", ("600938.SH",)
-).fetchone()
-name, db_file = row
-
-conn = sqlite3.connect(f"db/{db_file}")
-rows = conn.execute(
-    """
-    SELECT report_date, ex_date, record_date, cash_per_10, status
-    FROM dividend
-    WHERE code = ?
-    ORDER BY report_date DESC, plan_no
-    """,
-    ("600938.SH",),
-).fetchall()
-```
-
-也可以直接通过 `kv` 表读取类型库引用：
-
-```sql
-SELECT value FROM kv WHERE key = 'dividend_ref:type_energy';
-```
-
 ## 项目结构
 
 ```text
@@ -282,6 +192,7 @@ db-gen-stock/
 ├── docs/
 │   ├── design.md                # 设计文档
 │   └── project-standards.md     # 项目制作规范
+├── db/                          # 生成的 SQLite 数据库
 └── src/db_gen_ticket/
     ├── __init__.py              # 导出 main 入口
     ├── cli.py                   # 参数解析、配置校验、流程编排
@@ -289,24 +200,12 @@ db-gen-stock/
     └── store.py                 # SQLite 建表、upsert、增量状态
 ```
 
-## 开发与规范
-
-- 仅使用 Python 标准库，新增第三方依赖需在评审中说明理由。
-- 模块依赖保持单向：`cli → source`、`cli → store`，`source` 不触碰数据库，`store` 不发起网络请求。
-- 数据契约、编码约定、验收步骤与变更清单见 [docs/project-standards.md](docs/project-standards.md)。
-- 设计背景与字段口径见 [docs/design.md](docs/design.md)。
-- 修改后可先在隔离目录验证，避免污染本地数据库：
-
-  ```bash
-  uv run db-gen-ticket update --output-dir /tmp/db-gen-test
-  ```
-
 ## 已知限制
 
 - 仅支持 A 股市场（`.SH` / `.SZ` 等），港股 `.HK` 在设计上预留但尚未实现。
 - `pay_date`（派息日）数据源未提供，当前恒为 `NULL`。
 - `store.REFRESH_DAYS = 30` 尚未生效：已成功抓取的股票在未加 `--force` 时会持续跳过，不会按 30 天自动刷新。
-- 目前没有自动化测试套件，按 [docs/project-standards.md](docs/project-standards.md) 第 7 节手工验收。
+- 目前没有自动化测试套件。
 
 ## 许可证
 
