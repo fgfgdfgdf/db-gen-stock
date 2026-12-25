@@ -147,6 +147,16 @@ uv run db-gen-ticket update --incremental --since 2026-12-01
 4. 扫描与抓取全部成功后，将当天日期（UTC+8）写入 `list.db.kv` 的 `incremental_last_check`，下次默认从该日期往前 1 天重叠扫描；首次未指定 `--since` 时从昨天开始。
 5. 扫描或抓取失败时不推进游标，下次运行自动重试。
 
+### GitHub 每日自动更新
+
+仓库内置 workflow `.github/workflows/daily-update.yml`：
+
+- 每天北京时间 06:30（UTC 22:30）自动运行 `uv run db-gen-ticket update --incremental`；
+- 若 `db/` 有变化，由 `github-actions[bot]` 自动提交并推送到 `main`；
+- 支持在 GitHub 仓库的 **Actions → Daily Dividend Update → Run workflow** 手动触发。
+
+首次启用需确认仓库 **Settings → Actions → General → Workflow permissions** 已允许读写（Read and write permissions）。
+
 ## 输出数据库
 
 ```text
@@ -205,6 +215,8 @@ CREATE TABLE fetch_log (             -- 程序内部增量状态，不保证稳�
 
 ```text
 db-gen-stock/
+├── .github/workflows/
+│   └── daily-update.yml         # 每日增量更新并自动提交数据库
 ├── .gitignore
 ├── .python-version
 ├── LICENSE
