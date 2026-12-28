@@ -177,10 +177,12 @@ CREATE TABLE stock_list (
 );
 
 CREATE TABLE kv (
-  key   TEXT PRIMARY KEY,     -- dividend_ref:<type> 或 incremental_last_check
-  value TEXT NOT NULL         -- 类型库文件名 或 最近一次增量检查日期
+  key   TEXT PRIMARY KEY,     -- dividend_ref:<type> / incremental_last_check / data_version
+  value TEXT NOT NULL         -- 类型库文件名 / 最近一次增量检查日期 / 最新分红数据时间(UTC)
 );
 ```
+
+`kv.data_version`：所有行业库 `dividend.fetched_at` 的最大值（UTC，如 `2026-12-28T09:30:00Z`），每次 `update` 后写入，内容无变化时不改写。客户端只需下载 `list.db` 比较该值即可判断分红数据是否有更新（该值不变时无需下载任何 `type_*.db`）。
 
 ### `type_<type>.db`（如 `type_energy.db`）
 

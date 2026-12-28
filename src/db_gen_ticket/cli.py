@@ -127,6 +127,7 @@ def run(config_path, output_dir, force=False, incremental=False, since=None):
                 fetch_stock(s)
 
         store.upsert_list(list_conn, stocks, type_files)
+        store.refresh_data_version(list_conn, type_conns)
         if incremental and recent is not None and stats["failed"] == 0:
             store.set_kv(list_conn, INCREMENTAL_KEY, _cst_today().isoformat())
     finally:

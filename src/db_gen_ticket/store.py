@@ -132,3 +132,25 @@ def upsert_list(conn, stocks, type_files, now=None):
             (f"dividend_ref:{t}", f),
         )
     conn.commit()
+
+
+DATA_VERSION_KEY = "data_version"
+
+
+def refresh_data_version(list_conn, type_conns):
+    """Record the newest dividend fetched_at across type dbs into list.db kv.data_version.
+
+    Clients compare this value to decide whether dividend data changed: it only moves
+    when a dividend row is inserted or updated (unchanged rows keep their old fetched_at).
+    Returns the version string, or None when no dividend rows exist.
+    """
+    latest = None
+    for conn in type_conns.values():
+        row = conn.execute("SELECT MAX(fetched_at) FROM dividend").fetchone()
+        if row and row[0] and (latest is None or row[0] > latest):
+            latest = row[0]
+    if latest is None:
+        return None
+    if get_kv(list_conn, DATA_VERSION_KEY) != latest:
+        set_kv(list_conn, DATA_VERSION_KEY, latest)
+    return latest
