@@ -27,16 +27,26 @@ jobs:
           enable-cache: true
 
       - name: Run incremental dividend update
-        run: uv run db-gen-ticket update --incremental
+        run: |
+          uv run db-gen-ticket update --incremental | tee "$RUNNER_TEMP/update.log"
 
-      - name: Commit and push database changes
+      - name: Commit and push all changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- db; then
-            echo "No database changes to commit."
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes to commit."
             exit 0
           fi
-          git add db
-          git commit -m "chore(data): 每日增量更新分红数据"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          COMMIT_BODY="$(grep -E '^(incremental|done):' "$RUNNER_TEMP/update.log" || true)"
+          if [ -n "$COMMIT_BODY" ]; then
+            git commit -m "chore(data): 每日增量更新分红数据" -m "$COMMIT_BODY"
+          else
+            git commit -m "chore(data): 每日增量更新分红数据"
+          fi
           git push

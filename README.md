@@ -152,7 +152,7 @@ uv run db-gen-ticket update --incremental --since 2026-12-01
 仓库内置 workflow `.github/workflows/daily-update.yml`：
 
 - 每天北京时间 06:30（UTC 22:30）自动运行 `uv run db-gen-ticket update --incremental`；
-- 若 `db/` 有变化，由 `github-actions[bot]` 自动提交并推送到 `main`；
+- 若工作区有变化（包括 `db/` 数据库及其他变更文件），由 `github-actions[bot]` 一并提交并推送到 `main`，提交说明附带本次增量统计摘要；
 - 支持在 GitHub 仓库的 **Actions → Daily Dividend Update → Run workflow** 手动触发。
 
 首次启用需确认仓库 **Settings → Actions → General → Workflow permissions** 已允许读写（Read and write permissions）。
